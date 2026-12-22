@@ -1,0 +1,10 @@
+# local work
+work/
+downloads/
+*.db
+*.db.bak
+*.log
+.env
+key.txt
+__pycache__/
+*.pyc
