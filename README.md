@@ -7,6 +7,7 @@
 [![Stars](https://img.shields.io/github/stars/IvoryDD-dev/blue-archive-ru-translation?style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/stargazers)
 [![License](https://img.shields.io/github/license/IvoryDD-dev/blue-archive-ru-translation?style=for-the-badge)](LICENSE)
 [![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue?style=for-the-badge)](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
+[![Steam Guide](https://img.shields.io/badge/Steam-Guide-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861909988)
 
 **Скачать русификатор Blue Archive / русский перевод Blue Archive (Steam Global, v12)** — полная локализация английской Steam-версии: сюжет, интерфейс, MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили и патчер.
 
@@ -18,6 +19,7 @@
 
 - **[Релиз v12 (скачать)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v12)** — архив `blue-archive-ru-v12.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
 - Страница проекта: [ivorydd-dev.github.io/blue-archive-ru-translation](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
+- **[Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3861909988)** — инструкция по установке и обсуждение (гайд проходит модерацию Steam).
 - Исходные данные и патчер также лежат в репозитории (`data/`, `tools/`).
 
 ## Статус: v12 (полная сборка)
