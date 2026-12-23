@@ -1,8 +1,19 @@
 # Blue Archive RU
 
+[![Release](https://img.shields.io/github/v/release/IvoryDD-dev/blue-archive-ru?label=release)](https://github.com/IvoryDD-dev/blue-archive-ru/releases/latest)
+[![License](https://img.shields.io/github/license/IvoryDD-dev/blue-archive-ru)](LICENSE)
+[![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue)](https://ivorydd-dev.github.io/blue-archive-ru/)
+
 Фанатский русский перевод Steam-версии **Blue Archive** (Global, английская сборка) и инструменты для его применения.
+**Russian translation / RU localization for Blue Archive (Steam Global, English build)** — story, UI, MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles and patcher.
 
 Не связан с NEXON, NEXON Games или Yostar. Все права на игру и её ассеты принадлежат их владельцам.
+
+## Скачать
+
+- **[Релиз v12](https://github.com/IvoryDD-dev/blue-archive-ru/releases/tag/v12)** — архив `blue-archive-ru-v12.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
+- Страница проекта: [ivorydd-dev.github.io/blue-archive-ru](https://ivorydd-dev.github.io/blue-archive-ru/)
+- Исходные данные и патчер также лежат в репозитории (`data/`, `tools/`).
 
 ## Статус: v12 (полная сборка)
 
@@ -79,6 +90,18 @@ Steam при обновлении возвращает оригинальную 
 - [docs/STATUS_V12.md](docs/STATUS_V12.md) — статус, состав и проверки v12.
 - [docs/TRANSLATION_PIPELINE_RU.md](docs/TRANSLATION_PIPELINE_RU.md) — правила перевода и пайплайн.
 - [docs/BUILD_LOG.md](docs/BUILD_LOG.md) — история сборок.
+
+## English
+
+Russian fan localization (RU) for **Blue Archive** (Steam Global, English build). The source of meaning and structure is English only; tags, placeholders and line breaks are preserved.
+
+- **Release v12:** [blue-archive-ru-v12.zip](https://github.com/IvoryDD-dev/blue-archive-ru/releases/tag/v12) — translation data (`data/`), patcher (`tools/`), docs.
+- **Contents:** 225,501 story rows, 20,876 UI keys, 108,600 extra-table items in 14 tables (MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles, names, errors, gacha shop, mini-game).
+- **Usage:** install Python 3.10+ and `sqlcipher3`, then run
+  `python tools/apply_translation.py --db "path/to/ExcelDB.db" --key <SQLCipher key hex> --out ExcelDB_ru.db`
+  and replace the game's `ExcelDB.db` with the output (backup the original first, close the game).
+- **Checks:** output keeps the original CRC32 and passes `PRAGMA integrity_check`. No game DB, game files or SQLCipher key are included.
+- **Looking for a Blue Archive Russian translation / RU localization patch for Steam Global?** This repository contains the full v12 translation data and patcher (story, UI, MomoTalk, skills, subtitles and more).
 
 ## Благодарности
 

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Archive RU — русский перевод Blue Archive (Steam Global)</title>
+<meta name="description" content="Русский перевод Blue Archive (Steam Global, английская сборка): сюжет, интерфейс, MomoTalk, навыки, субтитры, профили и патчер. v12: 225 501 строка сюжета, 20 876 ключей UI, 108 600 строк в 14 доп. таблицах.">
+<meta name="keywords" content="Blue Archive, русский перевод, Blue Archive RU, локализация, Steam Global, MomoTalk, патчер, ExcelDB, Blue Archive Russian translation">
+<meta property="og:title" content="Blue Archive RU — русский перевод Blue Archive (Steam Global)">
+<meta property="og:description" content="Полный русский перевод Blue Archive для Steam Global: сюжет, интерфейс, MomoTalk, навыки, субтитры и патчер. Релиз v12.">
+<meta property="og:url" content="https://ivorydd-dev.github.io/blue-archive-ru/">
+<meta property="og:type" content="website">
+<style>
+  :root { --bg:#f5f7fb; --card:#fff; --text:#172033; --muted:#5b6478; --accent:#2f6bff; --accent2:#1647c9; --border:#dfe5f0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 56px; }
+  header { text-align:center; padding: 18px 0 8px; }
+  h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 42px); letter-spacing:-0.02em; }
+  .sub { color: var(--muted); font-size: 18px; margin: 0 auto 18px; max-width: 760px; }
+  .en { color: var(--muted); font-size: 15px; margin-top: 6px; }
+  .buttons { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin: 22px 0 8px; }
+  .btn { display:inline-block; padding: 12px 20px; border-radius: 10px; text-decoration:none; font-weight:600; border:1px solid var(--border); background:var(--card); color:var(--text); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .btn.primary:hover { background: var(--accent2); }
+  .btn:hover { border-color: var(--accent); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 30px 0; }
+  .card { background: var(--card); border:1px solid var(--border); border-radius: 14px; padding: 18px; }
+  .num { font-size: 28px; font-weight: 800; letter-spacing:-0.02em; }
+  .label { color: var(--muted); font-size: 14px; }
+  section { background: var(--card); border:1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin: 16px 0; }
+  h2 { margin: 0 0 10px; font-size: 21px; }
+  h3 { margin: 18px 0 8px; font-size: 17px; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+  code { background:#eef2f9; padding: 2px 6px; border-radius: 6px; font-size: 0.92em; }
+  pre { background:#0f172a; color:#e6edf7; padding: 14px 16px; border-radius: 10px; overflow-x:auto; font-size: 13px; }
+  ul { margin: 8px 0 0; padding-left: 22px; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; text-align:center; margin-top: 28px; }
+  @media (max-width: 640px) { section { padding: 18px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Blue Archive RU</h1>
+    <p class="sub">Фанатский русский перевод <strong>Blue Archive</strong> для Steam Global (английская сборка): сюжет, интерфейс, MomoTalk, описания событий, навыки, субтитры, профили и патчер.</p>
+    <p class="en">Russian fan translation (RU localization) for Blue Archive — Steam Global. Story, UI, MomoTalk and all text tables, plus a patcher.</p>
+    <div class="buttons">
+      <a class="btn primary" href="https://github.com/IvoryDD-dev/blue-archive-ru/releases/tag/v12">Скачать v12</a>
+      <a class="btn" href="https://github.com/IvoryDD-dev/blue-archive-ru">GitHub</a>
+      <a class="btn" href="https://github.com/IvoryDD-dev/blue-archive-ru/blob/main/docs/STATUS_V12.md">Статус и проверки</a>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card"><div class="num">225 501</div><div class="label">строка сюжета</div></div>
+    <div class="card"><div class="num">20 876</div><div class="label">ключей интерфейса</div></div>
+    <div class="card"><div class="num">108 600</div><div class="label">строк в 14 доп. таблицах</div></div>
+    <div class="card"><div class="num">CRC + integrity</div><div class="label">проверки пройдены</div></div>
+  </div>
+
+  <section>
+    <h2>Что переведено</h2>
+    <ul>
+      <li><strong>Сюжет</strong> — 225 501 строка (включая свежий хвост и 221 исправление старых ошибок).</li>
+      <li><strong>Интерфейс</strong> — 20 876 ключей (включая 945 ранее пропущенных строк и UI-хотфиксы).</li>
+      <li><strong>Доп. таблицы</strong> — 108 600 строк: MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра.</li>
+      <li><strong>EN-only:</strong> смысл и структура берутся из английской версии; теги, плейсхолдеры и переносы строк сохраняются 1:1.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Как применить</h2>
+    <ol>
+      <li>Скачай <a href="https://github.com/IvoryDD-dev/blue-archive-ru/releases/tag/v12"><code>blue-archive-ru-v12.zip</code></a> и распакуй.</li>
+      <li>Установи Python 3.10+ и <code>sqlcipher3</code>.</li>
+      <li>Закрой игру и сделай бэкап оригинального <code>ExcelDB.db</code>.</li>
+      <li>Запусти патчер (нужен ключ SQLCipher от твоей версии игры; в репозитории его нет):</li>
+    </ol>
+<pre>python tools/apply_translation.py --db "путь\к\ExcelDB.db" --key &lt;ключ SQLCipher&gt; --out ExcelDB_ru.db</pre>
+    <p>Патчер сверит старые строки, применит перевод, восстановит CRC32 исходного файла и проверит <code>PRAGMA integrity_check</code>. Затем положи <code>ExcelDB_ru.db</code> вместо <code>ExcelDB.db</code>.</p>
+  </section>
+
+  <section>
+    <h2>English</h2>
+    <p>Russian fan localization for <strong>Blue Archive</strong> (Steam Global, English build): story (225,501 rows), UI (20,876 keys) and 108,600 items across 14 extra tables (MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles, names, errors, gacha shop, mini-game). Download the v12 release, run the patcher against your clean <code>ExcelDB.db</code> with your SQLCipher key, and replace the game database while the game is closed. No game DB, game files or key are included.</p>
+  </section>
+
+  <footer>
+    Не связан с NEXON, NEXON Games, Yostar или Valve. Игра и её файлы принадлежат правообладателям.<br>
+    <a href="https://github.com/IvoryDD-dev/blue-archive-ru">github.com/IvoryDD-dev/blue-archive-ru</a>
+  </footer>
+</div>
+</body>
+</html>
