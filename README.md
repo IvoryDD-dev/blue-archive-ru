@@ -17,6 +17,13 @@ tools/
   apply_translation.py # применяет перевод к ExcelDB.db
 ```
 
+## Документация
+
+- [docs/TRANSLATION_PIPELINE_RU.md](docs/TRANSLATION_PIPELINE_RU.md) — правила перевода и пайплайн.
+- [docs/STATUS_V11.md](docs/STATUS_V11.md) — статус кандидата v11.
+- [docs/BUILD_LOG.md](docs/BUILD_LOG.md) — журнал сборок и исправлений.
+- [docs/SHIP_CHECKLIST_V11.md](docs/SHIP_CHECKLIST_V11.md) — чек-лист перед релизом.
+
 ## Как это работает
 
 Текст игры хранится в `ExcelDB.db` (SQLCipher) в виде FlatBuffer-блоба на строку таблицы. Мы находим в блобе строку по length-префиксу и uoffset-ссылке, дописываем перевод в конец блоба и переуказываем ссылку на него — исходные байты при этом не сдвигаются. После правки в конец файла дописываются 4 байта, восстанавливающие исходный CRC32: `TableCatalog.bytes` хранит именно CRC, поэтому игра считает базу оригинальной.
