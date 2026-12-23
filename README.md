@@ -1,18 +1,23 @@
-# Blue Archive RU
+# Blue Archive RU — русский перевод Steam Global (v12)
 
-[![Release](https://img.shields.io/github/v/release/IvoryDD-dev/blue-archive-ru?label=release)](https://github.com/IvoryDD-dev/blue-archive-ru/releases/latest)
-[![License](https://img.shields.io/github/license/IvoryDD-dev/blue-archive-ru)](LICENSE)
-[![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue)](https://ivorydd-dev.github.io/blue-archive-ru/)
+![Blue Archive RU — русский перевод Steam Global v12](docs/assets/banner.svg)
 
-Фанатский русский перевод Steam-версии **Blue Archive** (Global, английская сборка) и инструменты для его применения.
+[![Release](https://img.shields.io/github/v/release/IvoryDD-dev/blue-archive-ru-translation?label=release&style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IvoryDD-dev/blue-archive-ru-translation/total?style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases)
+[![Stars](https://img.shields.io/github/stars/IvoryDD-dev/blue-archive-ru-translation?style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/stargazers)
+[![License](https://img.shields.io/github/license/IvoryDD-dev/blue-archive-ru-translation?style=for-the-badge)](LICENSE)
+[![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue?style=for-the-badge)](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
+
+**Скачать русификатор Blue Archive / русский перевод Blue Archive (Steam Global, v12)** — полная локализация английской Steam-версии: сюжет, интерфейс, MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили и патчер.
+
 **Russian translation / RU localization for Blue Archive (Steam Global, English build)** — story, UI, MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles and patcher.
 
 Не связан с NEXON, NEXON Games или Yostar. Все права на игру и её ассеты принадлежат их владельцам.
 
 ## Скачать
 
-- **[Релиз v12](https://github.com/IvoryDD-dev/blue-archive-ru/releases/tag/v12)** — архив `blue-archive-ru-v12.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
-- Страница проекта: [ivorydd-dev.github.io/blue-archive-ru](https://ivorydd-dev.github.io/blue-archive-ru/)
+- **[Релиз v12 (скачать)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v12)** — архив `blue-archive-ru-v12.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
+- Страница проекта: [ivorydd-dev.github.io/blue-archive-ru-translation](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
 - Исходные данные и патчер также лежат в репозитории (`data/`, `tools/`).
 
 ## Статус: v12 (полная сборка)
@@ -85,6 +90,26 @@ Steam при обновлении возвращает оригинальную 
 - Имена собственные, хэштеги, коды и часть латинских названий (например, `Blu-ray`, `Eleph`) оставлены как в оригинале.
 - В репозитории нет `ExcelDB.db`, игровых файлов и ключа SQLCipher.
 
+## Частые вопросы (FAQ)
+
+**Где скачать русский перевод Blue Archive для Steam?**
+Готовый архив — в разделе [Releases v12](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v12) (`blue-archive-ru-v12.zip`). Там же `SHA256SUMS.txt` для проверки.
+
+**Как установить русификатор Blue Archive?**
+Распакуй архив, установи Python 3.10+ и `sqlcipher3`, закрой игру, сделай бэкап `ExcelDB.db` и запусти `tools/apply_translation.py --db ... --key ... --out ExcelDB_ru.db`. Затем положи `ExcelDB_ru.db` вместо `ExcelDB.db`. Подробная команда — в разделе [«Как применить»](#как-применить).
+
+**Нужен ли ключ SQLCipher?**
+Да, ключ от `ExcelDB.db` твоей версии игры. В репозитории его нет — он не распространяется вместе с переводом.
+
+**Это безопасно?**
+Да: открытые скрипты без `.exe`, исходная база не изменяется (патчер пишет в `--out`), CRC32 восстанавливается до исходного, перед заменой проверяется `PRAGMA integrity_check`. Всё равно делай бэкап перед установкой.
+
+**Перевод работает после обновления игры?**
+Патчер сверит старые строки и не испортит несовпавшие, но новые строки останутся на английском, пока данные не обновят под новую версию базы.
+
+**Почему часть текста осталась на английском?**
+Имена собственные, хэштеги, коды, часть латинских терминов (`Blu-ray`, `Eleph`) и внутренние ключи эмодзи не переводятся намеренно. Подробнее — в разделе «Ограничения».
+
 ## Документация
 
 - [docs/STATUS_V12.md](docs/STATUS_V12.md) — статус, состав и проверки v12.
@@ -95,7 +120,7 @@ Steam при обновлении возвращает оригинальную 
 
 Russian fan localization (RU) for **Blue Archive** (Steam Global, English build). The source of meaning and structure is English only; tags, placeholders and line breaks are preserved.
 
-- **Release v12:** [blue-archive-ru-v12.zip](https://github.com/IvoryDD-dev/blue-archive-ru/releases/tag/v12) — translation data (`data/`), patcher (`tools/`), docs.
+- **Release v12:** [blue-archive-ru-v12.zip](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v12) — translation data (`data/`), patcher (`tools/`), docs.
 - **Contents:** 225,501 story rows, 20,876 UI keys, 108,600 extra-table items in 14 tables (MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles, names, errors, gacha shop, mini-game).
 - **Usage:** install Python 3.10+ and `sqlcipher3`, then run
   `python tools/apply_translation.py --db "path/to/ExcelDB.db" --key <SQLCipher key hex> --out ExcelDB_ru.db`
