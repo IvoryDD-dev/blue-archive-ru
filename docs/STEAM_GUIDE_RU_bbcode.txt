@@ -1,12 +1,12 @@
-[h1]Русификатор Blue Archive — полный русский перевод v13.1 (Steam Global)[/h1]
+[h1]Русификатор Blue Archive — полный русский перевод v13.2 (Steam Global)[/h1]
 
 [b]Полный русский перевод Blue Archive для Steam Global:[/b] сюжет, интерфейс, MomoTalk, навыки, описания событий, субтитры, профили и все текстовые таблицы. Открытые данные и патчер, без .exe.
 
 [list]
 [*][b]Репозиторий:[/b] https://github.com/IvoryDD-dev/blue-archive-ru-translation
-[*][b]Релиз v13.1:[/b] https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.1
+[*][b]Релиз v13.2:[/b] https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.2
 [*][b]Сайт:[/b] https://ivorydd-dev.github.io/blue-archive-ru-translation/
-[*][b]Состав v13.1:[/b] 225 501 строка сюжета, 20 883 ключа интерфейса, 109 148 строк в 15 дополнительных таблицах (MomoTalk, лобби, события, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра, реплики эмодзи-диалогов).
+[*][b]Состав v13.2:[/b] 225 501 строка сюжета, 20 883 ключа интерфейса, 109 148 строк в 15 дополнительных таблицах (MomoTalk, лобби, события, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра, реплики эмодзи-диалогов).
 [/list]
 
 [h2]Что переведено[/h2]
@@ -20,8 +20,8 @@
 
 [h2]Скачать[/h2]
 [list]
-[*]Открой релиз v13.1: https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.1
-[*]Скачай [b]blue-archive-ru-v13.1.zip[/b] (данные перевода, патчер, документация) и [b]SHA256SUMS.txt[/b].
+[*]Открой релиз v13.2: https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.2
+[*]Скачай [b]blue-archive-ru-v13.2.zip[/b] (данные перевода, патчер, документация) и [b]SHA256SUMS.txt[/b].
 [*]Распакуй архив в удобную папку (не в системные каталоги).
 [/list]
 
@@ -53,7 +53,7 @@ python tools/apply_translation.py `
 [list]
 [*]CRC32 собранной базы совпадает с оригиналом (0x56979e10); PRAGMA integrity_check = ok.
 [*]Сборка из чистой базы через tools/apply_translation.py применяет все 225 501 строку сюжета, 20 883 ключа UI и 109 148 строк доп. таблиц; пропусков — 0; расхождений с эталоном — 0.
-[*]Детерминированные проверки и guard-правила по всему корпусу: 0 срабатываний; независимая проверка в Google AI Mode: VERDICT: PASS.
+[*]Детерминированные проверки и guard-правила по всему корпусу: 0 срабатываний; v13.1 прошла независимую проверку в Google AI Mode (VERDICT: PASS), изменения v13.2 проверены детерминированными воротами и guard-правилами.
 [*]В архиве только открытые скрипты и данные, без .exe, игровых файлов и ключа.
 [*]Перед установкой всегда делай бэкап. Использование модификации — на твой страх и риск; не используй в коммерческих целях.
 [/list]
@@ -67,16 +67,17 @@ python tools/apply_translation.py `
 
 [b]Где сообщить об ошибке?[/b] Issues на GitHub: https://github.com/IvoryDD-dev/blue-archive-ru-translation/issues
 
-[h2]Changelog v13.1[/h2]
+[h2]Changelog v13.2[/h2]
 [list]
+[*][b]Унификация по всему корпусу:[/b] Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса; склонение «Академия Геенны», «Ариуса», «Абидоса», «базилика Ариуса», «Решатель проблем», «Команда старост»; 1 166 строк изменено относительно v13.1.
 [*][b]Терминология и канон:[/b] Генеральный ученический совет, ученик/ученица и ученический совет, Отряд правосудия, Отряд Фореклоз, Команда старост / Комитет старост, Общество Пандемониума, Чайная вечеринка, Променад Чёрной Черепахи, Шиттимский сундук, Природная Красота, Морская школа Одиссея, Золотое Руно, Клуб дополнительных занятий, Железнодорожная академия Хайлендер, Академия Геенна / Геенны, Шун (маленькая).
 [*][b]Имена:[/b] Арис (единое несклоняемое написание, женский род), Кэй, Майн, Нацу, Бина, Отохана Сумирэ, Кёямы Кадзусы, Аби-Эшу, Блю Архив.
 [*][b]Грамматика, род и падежи:[/b] исправлены согласования в сотнях строк (Арис — «восстановлена», староста — «пропала»/«старшая», Черино — «задумала», «Сэнсэя похищают», «Сэнсэю удастся», «Т-только» без пробелов вокруг дефиса и т.п.).
 [*][b]Смысл, кальки и структура:[/b] убраны подмены текста (UI 2581663900 — восстановлен перевод про Синее и Красное Ядра), исправлены кальки и обороты, удалён технический префикс i3;Карин;02; в строке 139286.
 [*][b]Новые строки (555):[/b] CharacterDialogEmojiDBSchema — 395, LocalizeSkillDBSchema — 110, LocalizeEtcDBSchema — 43, UI — 7.
-[*][b]Итого:[/b] 10 235 строк изменено/добавлено относительно v13 (сюжет 5 227, UI 424, доп. таблицы 4 584); сборка из чистой базы прошла с 0 пропусков, CRC32 совпадает (0x56979e10), PRAGMA integrity_check = ok; независимая проверка — VERDICT: PASS.
+[*][b]Итого:[/b] 11 250 строк изменено/добавлено относительно v13 (сюжет 5 780, UI 615, доп. таблицы 4 855); сборка из чистой базы прошла с 0 пропусков, CRC32 совпадает (0x56979e10), PRAGMA integrity_check = ok; v13.1 прошла независимую проверку в Google AI Mode (VERDICT: PASS), изменения v13.2 проверены детерминированными воротами и guard-правилами (0 срабатываний).
 [*]Русификатор не запускает игру и не содержит античит-обходов.
 [/list]
 
 [h2]English[/h2]
-Russian fan localization (RU) for Blue Archive (Steam Global, English build): 225,501 story rows, 20,883 UI keys and 109,148 items across 15 extra tables, plus an open-source Python patcher for ExcelDB.db. Download the v13.1 release, run tools/apply_translation.py with your clean ExcelDB.db and SQLCipher key, and replace the game database while the game is closed. No game files or SQLCipher key are included. Not affiliated with NEXON, NEXON Games or Yostar.
+Russian fan localization (RU) for Blue Archive (Steam Global, English build): 225,501 story rows, 20,883 UI keys and 109,148 items across 15 extra tables, plus an open-source Python patcher for ExcelDB.db. Download the v13.2 release, run tools/apply_translation.py with your clean ExcelDB.db and SQLCipher key, and replace the game database while the game is closed. No game files or SQLCipher key are included. Not affiliated with NEXON, NEXON Games or Yostar.
