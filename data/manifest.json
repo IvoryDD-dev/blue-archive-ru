@@ -1,6 +1,6 @@
 {
   "project": "Blue Archive RU",
-  "version": "v13.5",
+  "version": "v13.6",
   "source": "Blue Archive Steam Global (English ExcelDB)",
   "source_language": "EN",
   "generated_at": "2026-12-26",
@@ -9,15 +9,15 @@
       "file": "story_ru.jsonl.gz",
       "rows": 225501,
       "format": "{\"rowid\",\"gid\",\"en\",\"ru\"}",
-      "sha256": "41781fe8ae49632fd241fdd2fef631ab41c24356cb7afebcaf563e482a752bc9",
-      "size": 13249318
+      "sha256": "91592c8f89e0ba151c0110caa13a1edd42602b03c97474cf00274db5b3497342",
+      "size": 13251262
     },
     "ui": {
       "file": "ui_ru.jsonl.gz",
       "rows": 20883,
       "format": "{\"key\",\"en\",\"ru\"}",
-      "sha256": "155013d580824f5b6c094d3600b7280ad365a4dc84f29e3ee7c891cd5d4ce95f",
-      "size": 1131034
+      "sha256": "e2228c7dea51ab9b7f41a9271c58727d1f8fb806dd4f98a50bffa69527c05f01",
+      "size": 1131009
     },
     "extra": {
       "file": "extra_ru.jsonl.gz",
@@ -40,13 +40,13 @@
         "CharacterDialogEmojiDBSchema": 395
       },
       "format": "{\"table\",\"rowid\",\"slot\",\"target_pos\",\"en\",\"ru\"}",
-      "sha256": "bab3e16f2ebf9b2e6e0d40de245a5ce15cfc68f838eda5dd83347e8461f7e758",
-      "size": 3734447
+      "sha256": "3ba35255e0b8f9874b9b37db004ca2028f3f30ddf87f0197864c6d2b0b919912",
+      "size": 3734041
     }
   },
   "staged_db_check": {
-    "size": 427458564,
-    "sha256": "ce849ff22fde586ab4e2aa70038072c18be14bd02d2466a3fc658288523ac883",
+    "size": 427438084,
+    "sha256": "286d110cb23552fea123dd0135cb92320b053e1b4a3d358b7b823ed2c5f69783",
     "crc32": "0x56979e10",
     "integrity_check": "ok"
   },
@@ -61,6 +61,7 @@
     "v13.2 (2026-12-25): full-corpus consistency pass — 1,166 rows changed vs v13.1 (story 636, UI 216, extra 314) and 11,250 vs v13: spelling/canon unification (Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса), declension of Академия Геенны, района/школы/пустыни Абидоса, Ариуса, Решатель проблем, Команда старост; guard checks = 0.",
     "v13.3 (2026-12-25): legacy terminology cleanup — 229 rows changed vs v13.2 (story 129, UI 50, extra 50), 11,455 vs v13: Отряд Фореклоз variants (группа/спецназ/спецподразделение/оперативная группа по выселению), Команда старост Геенны (Отряд префектуры Геенна), Тринити (Тринити Генерал/Общая школа/Общее училище), Геенна→Геенны in collocations, Мине→Майн (Mine), Академия Геенны, Club sweets after school; guard checks = 0.",
     "v13.4 (2026-12-25): Remedial Knights and Highlander unification — 129 rows changed vs v13.3 (story 28, UI 21, extra 80), 11,574 vs v13: Ремедиал Найтс → Ремедиальные Рыцари (all cases), Ремедиальные рыцари capitalization, Железнодорожная академия Хайлендер (instead of Хайлендер Рейлроуд / Хайлендерская железная дорога / Академия Железной Дороги Хайлендера), Антикварный Серафим (Antique Seraphim), Отряд Фореклоз (по принудительному взысканию); guard checks = 0.",
-    "v13.5 (2026-12-26): mass typography and untranslated-terms pass — 3,423 rows changed vs v13.4 (story 2,300, UI 9, extra 1,114): stutter hyphens «Т - ты» → «Т-ты» (420), trailing spaces removed (2,220), space before closing quotes (99), title semicolons, и.о. lowercase, Чертёж, Сигурэ→Сигуре; ATK→АТК (285), DEF→ЗАЩ (89), translated skill terms (This'll Hurt Y'know, Thermite Punch, Buddy Up With Ibuki Today, Heater→Обогреватель, Water Cloud, Emergency Vehicle No. 11, Aiding Mindset, Sales, Shellflower), target→цели, pack-details boilerplate, Сэнсэй gender fixes; guard checks = 0."
+    "v13.5 (2026-12-26): mass typography and untranslated-terms pass — 3,423 rows changed vs v13.4 (story 2,300, UI 9, extra 1,114): stutter hyphens «Т - ты» → «Т-ты» (420), trailing spaces removed (2,220), space before closing quotes (99), title semicolons, и.о. lowercase, Чертёж, Сигурэ→Сигуре; ATK→АТК (285), DEF→ЗАЩ (89), translated skill terms (This'll Hurt Y'know, Thermite Punch, Buddy Up With Ibuki Today, Heater→Обогреватель, Water Cloud, Emergency Vehicle No. 11, Aiding Mindset, Sales, Shellflower), target→цели, pack-details boilerplate, Сэнсэй gender fixes; guard checks = 0.",
+    "v13.6 (2026-12-26): mass typography + English-term pass — 9,395 rows changed vs v13.5 (story 8,063, UI 270, extra 1,062): straight quotes → «…» across 7,033+ rows (plus 41 odd-quote fixes), ё restored (ещё, её, пришёл, идёт, счёт, тяжёлая...), 285 «Команда старост» case fixes, 148 «ученический совет», 115 «Клуб дополнительных занятий», 38 «Транс-пустынная железная дорога», 83 hyphen dashes → em dashes, 65 two-dot ellipses, 24 «Я-я» stutters; skill terms translated (Abi-Eshuh, Fan Service, Dealer, Furin Kazan, Travel Bag, May I Have Your Attention, HE Shell Autoloader, Main Armament Aim & Fire, EX Charge, Battlefield Sensations, Right/Left Jab, Counter Claw, Claw Sweep, Banzai Stretches, Declaration: Closed Today, Rhythm Up, Dive Start, Back to the Surface, Strong Fundamentals, Code Name 02, Out(s), Sticky Fluid, Decaying Drum Barrel, Meshulashim, Support Core, Crit DMG, Sale, TCCC title, Reisa (Magical), Drone Support, Modded Grenade Lob, Milk/Manju/Corn Stick); EX-скилл/EX-навык → EX-умение (144); misc (Mindscape Bloom, Knockout Pipe, Choice Box, STEP UP, Premium Dash, maid cafes, Кама-Бокэ Гэйл, split Did you line); guard checks = 0."
   ]
 }
