@@ -1,6 +1,6 @@
 {
   "project": "Blue Archive RU",
-  "version": "v13.3",
+  "version": "v13.4",
   "source": "Blue Archive Steam Global (English ExcelDB)",
   "source_language": "EN",
   "generated_at": "2026-12-25",
@@ -9,15 +9,15 @@
       "file": "story_ru.jsonl.gz",
       "rows": 225501,
       "format": "{\"rowid\",\"gid\",\"en\",\"ru\"}",
-      "sha256": "420a6c31d51e88e619f8fccc56b24200854ed021f9b6053817e297757709dc76",
-      "size": 13249978
+      "sha256": "75c2972c1d31abb231ccf0b442d1a1ed841f82e96d85f2b6d29bcd1278416165",
+      "size": 13249943
     },
     "ui": {
       "file": "ui_ru.jsonl.gz",
       "rows": 20883,
       "format": "{\"key\",\"en\",\"ru\"}",
-      "sha256": "354253d6030c5dc6f8f384929526200f87a89c8fa4a2e3474aeb90ba4852e1e7",
-      "size": 1131046
+      "sha256": "e5a6ec370a0690ab199e0d6b2a838da1fd50ccc127d4d214c482dd594237276f",
+      "size": 1131038
     },
     "extra": {
       "file": "extra_ru.jsonl.gz",
@@ -40,13 +40,13 @@
         "CharacterDialogEmojiDBSchema": 395
       },
       "format": "{\"table\",\"rowid\",\"slot\",\"target_pos\",\"en\",\"ru\"}",
-      "sha256": "8de1ae7215492cc2b0b331e0ba689e109f0fb9de70a067bc26bbc8c2368ba6cd",
-      "size": 3735335
+      "sha256": "8b1886fec60a72556e15c38abbe5a17adf799879eef24da8c8ab554346210da1",
+      "size": 3735340
     }
   },
   "staged_db_check": {
     "size": 427450372,
-    "sha256": "b41e35a05d0b51d1257e06741129cb38ab0a9954fd5839f2f21bb8a2d3972053",
+    "sha256": "79dd73e71ecc988136634360b274dccee81b4e64e4a7fce2db70f373233d80ba",
     "crc32": "0x56979e10",
     "integrity_check": "ok"
   },
@@ -59,6 +59,7 @@
     "CharacterDialogEmojiDBSchema (395 items) is included starting v13.1.",
     "v13.1 (2026-12-25): quality follow-up over v13 — 10,235 rows changed/added (9,680 changed + 555 new: CharacterDialogEmojiDBSchema 395, LocalizeEtcDBSchema 43, LocalizeSkillDBSchema 110, UI 7); terminology unification (ученический совет, Отряд правосудия, Отряд Фореклоз, Команда старост, Геенна/Геенны, Шиттимский сундук, Природная Красота), canonical names (Бина, Кэй, Майн, Нацу, Железнодорожная академия Хайлендер, Променад Чёрной Черепахи), gender/agreement/case fixes, typo and mistranslation fixes, guard checks = 0; independently verified VERDICT: PASS (Google AI Mode).",
     "v13.2 (2026-12-25): full-corpus consistency pass — 1,166 rows changed vs v13.1 (story 636, UI 216, extra 314) and 11,250 vs v13: spelling/canon unification (Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса), declension of Академия Геенны, района/школы/пустыни Абидоса, Ариуса, Решатель проблем, Команда старост; guard checks = 0.",
-    "v13.3 (2026-12-25): legacy terminology cleanup — 229 rows changed vs v13.2 (story 129, UI 50, extra 50), 11,455 vs v13: Отряд Фореклоз variants (группа/спецназ/спецподразделение/оперативная группа по выселению), Команда старост Геенны (Отряд префектуры Геенна), Тринити (Тринити Генерал/Общая школа/Общее училище), Геенна→Геенны in collocations, Мине→Майн (Mine), Академия Геенны, Club sweets after school; guard checks = 0."
+    "v13.3 (2026-12-25): legacy terminology cleanup — 229 rows changed vs v13.2 (story 129, UI 50, extra 50), 11,455 vs v13: Отряд Фореклоз variants (группа/спецназ/спецподразделение/оперативная группа по выселению), Команда старост Геенны (Отряд префектуры Геенна), Тринити (Тринити Генерал/Общая школа/Общее училище), Геенна→Геенны in collocations, Мине→Майн (Mine), Академия Геенны, Club sweets after school; guard checks = 0.",
+    "v13.4 (2026-12-25): Remedial Knights and Highlander unification — 129 rows changed vs v13.3 (story 28, UI 21, extra 80), 11,574 vs v13: Ремедиал Найтс → Ремедиальные Рыцари (all cases), Ремедиальные рыцари capitalization, Железнодорожная академия Хайлендер (instead of Хайлендер Рейлроуд / Хайлендерская железная дорога / Академия Железной Дороги Хайлендера), Антикварный Серафим (Antique Seraphim), Отряд Фореклоз (по принудительному взысканию); guard checks = 0."
   ]
 }
