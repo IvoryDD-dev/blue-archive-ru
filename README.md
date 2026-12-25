@@ -1,6 +1,6 @@
-# Blue Archive RU — русский перевод Steam Global (v13.4)
+# Blue Archive RU — русский перевод Steam Global (v13.5)
 
-![Blue Archive RU — русский перевод Steam Global v13.4](docs/assets/banner.svg)
+![Blue Archive RU — русский перевод Steam Global v13.5](docs/assets/banner.svg)
 
 [![Release](https://img.shields.io/github/v/release/IvoryDD-dev/blue-archive-ru-translation?label=release&style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IvoryDD-dev/blue-archive-ru-translation/total?style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases)
@@ -9,7 +9,7 @@
 [![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue?style=for-the-badge)](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
 [![Steam Guide](https://img.shields.io/badge/Steam-Guide-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861909988)
 
-**Скачать русификатор Blue Archive / русский перевод Blue Archive (Steam Global, v13.4)** — полная локализация английской Steam-версии: сюжет, интерфейс, MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили и патчер.
+**Скачать русификатор Blue Archive / русский перевод Blue Archive (Steam Global, v13.5)** — полная локализация английской Steam-версии: сюжет, интерфейс, MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили и патчер.
 
 **Russian translation / RU localization for Blue Archive (Steam Global, English build)** — story, UI, MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles and patcher.
 
@@ -17,18 +17,19 @@
 
 ## Скачать
 
-- **[Релиз v13.4 (скачать)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.4)** — архив `blue-archive-ru-v13.4.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
+- **[Релиз v13.5 (скачать)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.5)** — архив `blue-archive-ru-v13.5.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
 - Страница проекта: [ivorydd-dev.github.io/blue-archive-ru-translation](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
 - **[Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3861909988)** — инструкция по установке и обсуждение (гайд проходит модерацию Steam).
 - Исходные данные и патчер также лежат в репозитории (`data/`, `tools/`).
 
-## Статус: v13.4 (полная сборка + аудит качества)
+## Статус: v13.5 (полная сборка + аудит качества)
 
 - **Сюжет:** 225 501 строка (`ScenarioScriptDBSchema`).
 - **Интерфейс:** 20 883 ключа (`LocalizeDBSchema`).
 - **Дополнительные таблицы:** 109 148 строк в 15 таблицах — MomoTalk (`AcademyMessanger`, `CharacterDialog`), диалоги в лобби, описания событий, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра и реплики эмодзи-диалогов (`CharacterDialogEmojiDBSchema`).
-- **v13.4 — что исправлено относительно v13:** 11 574 строк изменено/добавлено (сюжет — 5 931, интерфейс — 669, доп. таблицы — 4 974):
+- **v13.5 — что исправлено относительно v13:** 14 964 строк изменено/добавлено (сюжет — 8 201, интерфейс — 678, доп. таблицы — 6 085):
   - 555 новых строк: `CharacterDialogEmojiDBSchema` — 395, `LocalizeSkillDBSchema` — 110, `LocalizeEtcDBSchema` — 43, UI — 7;
+  - v13.5 — массовая чистка: типографика по всему корпусу (420 строк с заиканием «Т - ты» → «Т-ты», 2 220 строк с хвостовыми пробелами, 99 строк с пробелом перед закрывающей кавычкой, заголовки с «;», «и.о.», «чертёж», «Сигуре»); непереведённые термины и статы в навыках: `ATK` → `АТК` (285 строк), `DEF` → `ЗАЩ` (89), `target` → `цели`, `This'll Hurt, Y'know` → «Будет больно, знаешь ли», `Thermite Punch!` → «Термитовый удар!», `Buddy Up With Ibuki Today!` → «Сегодня подружись с Ибуки!», `Heater` → «Обогреватель», `Water Cloud` → «Водяное облако», `Emergency Vehicle No. 11` → «Машина экстренной помощи №11», `Aiding Mindset` → «Настрой на помощь», `Sales` → «Продажи», `Shellflower` → «Цветок-ракушка», шаблоны «Please refer…», «(Your Name Here)», «(Recipient's Name)»; исправлен род в 10 репликах про Сэнсэя; 3 423 строки изменено относительно v13.4;
   - v13.4 — имена и названия: `Ремедиальные Рыцари` вместо «Ремедиал Найтс» (все падежи), `Железнодорожная академия Хайлендер` вместо «Хайлендер Рейлроуд» / «Хайлендерская железная дорога» / «Академия Железной Дороги Хайлендера», `Антикварный Серафим` вместо «Antique Seraphim» / «Антик Серафим» / «Антикварная Серафима», `Отряд Фореклоз` вместо «Отряд по принудительному взысканию»; 129 строк изменено относительно v13.3;
   - v13.3 — чистка legacy-терминов: «Отряд Фореклоз» (вместо «группа/спецназ/спецподразделение/оперативная группа по выселению»), «Команда старост Геенны» (вместо «Отряд префектуры Геенна»), «Тринити» (вместо «Тринити Генерал»/«Общая школа»/«Общее училище»), склонение «Геенны» в сочетаниях (район, Лига наследия, Кубок, вечеринка, Кампус, Площадь, участник), «Майн» вместо «Мине» (Mine), «Клуб сладостей после школы»; 229 строк изменено относительно v13.2;
   - v13.2 — сплошная унификация по всему корпусу: написания имён (`Хошино`, `Сэрика`, `Азуза`, `Хьяккияко`, `Хяккарёран`, `Тинацу`, `Отохана`, `Кадзуса`), склонение `Академия Геенны`, `район/школа/пустыня Абидоса`, `Ариуса`, `базилика Ариуса`, `Решатель проблем`, `Команда старост`; 1 166 строк изменено относительно v13.1;
@@ -37,10 +38,10 @@
   - грамматика, род и падежи: исправлены согласования в сотнях строк (Арис — «восстановлена», староста — «пропала»/«старшая», Черино — «задумала», «Сэнсэя похищают», «Сэнсэю удастся», «Т-только» без пробелов вокруг дефиса и т.п.);
   - смысл, кальки и структура: убраны подмены текста (UI 2581663900 — восстановлен перевод про Синее и Красное Ядра), исправлены кальки и обороты («По ту сторону добра и зла», «вместо Генерального ученического совета», «Искра, за которой гонялась девочка», «щель масс», «снежный конус» и др.), удалён технический префикс `i3;Карин;02;` в строке 139286.
 - **Язык-источник:** только английский (`TextEn` / `En`); структура, теги, плейсхолдеры и переносы строк сохраняются 1:1.
-- **Проверки:** `PRAGMA integrity_check = ok`; CRC32 собранной базы совпадает с оригиналом (`0x56979e10`); сборка из чистой базы через `tools/apply_translation.py`: сюжет 225 501/225 501, UI 20 883/20 883, доп. таблицы 109 148/109 148, пропусков — 0. Детерминированные проверки и guard-правила по всему корпусу: 0 срабатываний. v13.1 прошла независимую проверку в Google AI Mode (`VERDICT: PASS`); изменения v13.4 проверены детерминированными воротами и guard-правилами (0 срабатываний).
+- **Проверки:** `PRAGMA integrity_check = ok`; CRC32 собранной базы совпадает с оригиналом (`0x56979e10`); сборка из чистой базы через `tools/apply_translation.py`: сюжет 225 501/225 501, UI 20 883/20 883, доп. таблицы 109 148/109 148, пропусков — 0. Детерминированные проверки и guard-правила по всему корпусу: 0 срабатываний. v13.1 прошла независимую проверку в Google AI Mode (`VERDICT: PASS`); изменения v13.5 проверены детерминированными воротами и guard-правилами (0 срабатываний).
 - **Живой тест в игре** автоматически не проводился.
 
-Подробности: [docs/STATUS_V13_4.md](docs/STATUS_V13_4.md). Машиночитаемые метрики и хэши файлов: [data/manifest.json](data/manifest.json).
+Подробности: [docs/STATUS_V13_5.md](docs/STATUS_V13_5.md). Машиночитаемые метрики и хэши файлов: [data/manifest.json](data/manifest.json).
 
 ## Что внутри
 
@@ -56,7 +57,8 @@ tools/
   fb_tool.py           # разбор/подмена строк в FlatBuffer-блобах
   crc_fix.py           # восстановление CRC32 после правки
 docs/
-  STATUS_V13_4.md            # статус и проверки сборки v13.4
+  STATUS_V13_5.md            # статус и проверки сборки v13.5
+  STATUS_V13_4.md            # статус и проверки сборки v13.4 (история)
   STATUS_V13_3.md            # статус и проверки сборки v13.3 (история)
   STATUS_V13_2.md            # статус и проверки сборки v13.2 (история)
   STATUS_V13_1.md            # статус и проверки сборки v13.1 (история)
@@ -100,7 +102,7 @@ Steam при обновлении возвращает оригинальную 
 
 ## Ограничения
 
-- `CharacterDialogEmojiDBSchema` переведена в v13.4 (395 текстовых реплик); служебные ключи эмодзи (`Angry`, `Angry_Nobubble` и т.п.) остаются как в оригинале.
+- `CharacterDialogEmojiDBSchema` переведена в v13.5 (395 текстовых реплик); служебные ключи эмодзи (`Angry`, `Angry_Nobubble` и т.п.) остаются как в оригинале.
 - `LocalizeSkillEffectDBSchema` и `LocalizeSkillNewDBSchema` не включены: там только тестовые/`Dummy`-строки и служебный мусор.
 - Имена собственные, хэштеги, коды, обозначения типов оружия (`SR`, `AR`, `SG`, `MG` и т.п.) и часть латинских аббревиатур (`Blu-ray`, `EX`, `HP`, `ATK`, `MomoTalk`) оставлены как в оригинале; имена и термины из глоссария переведены (включая `Eleph` → `Элеф`).
 - В репозитории нет `ExcelDB.db`, игровых файлов и ключа SQLCipher.
@@ -108,7 +110,7 @@ Steam при обновлении возвращает оригинальную 
 ## Частые вопросы (FAQ)
 
 **Где скачать русский перевод Blue Archive для Steam?**
-Готовый архив — в разделе [Releases v13.4](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.4) (`blue-archive-ru-v13.4.zip`). Там же `SHA256SUMS.txt` для проверки.
+Готовый архив — в разделе [Releases v13.5](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.5) (`blue-archive-ru-v13.5.zip`). Там же `SHA256SUMS.txt` для проверки.
 
 **Как установить русификатор Blue Archive?**
 Распакуй архив, установи Python 3.10+ и `sqlcipher3`, закрой игру, сделай бэкап `ExcelDB.db` и запусти `tools/apply_translation.py --db ... --key ... --out ExcelDB_ru.db`. Затем положи `ExcelDB_ru.db` вместо `ExcelDB.db`. Подробная команда — в разделе [«Как применить»](#как-применить).
@@ -127,7 +129,7 @@ Steam при обновлении возвращает оригинальную 
 
 ## Документация
 
-- [docs/STATUS_V13_4.md](docs/STATUS_V13_4.md) — статус, состав и проверки v13.4.
+- [docs/STATUS_V13_5.md](docs/STATUS_V13_5.md) — статус, состав и проверки v13.5.
 - [docs/TRANSLATION_PIPELINE_RU.md](docs/TRANSLATION_PIPELINE_RU.md) — правила перевода и пайплайн.
 - [docs/BUILD_LOG.md](docs/BUILD_LOG.md) — история сборок.
 
@@ -135,14 +137,14 @@ Steam при обновлении возвращает оригинальную 
 
 Russian fan localization (RU) for **Blue Archive** (Steam Global, English build). The source of meaning and structure is English only; tags, placeholders and line breaks are preserved.
 
-- **Release v13.4:** [blue-archive-ru-v13.4.zip](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.4) — translation data (`data/`), patcher (`tools/`), docs.
+- **Release v13.5:** [blue-archive-ru-v13.5.zip](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.5) — translation data (`data/`), patcher (`tools/`), docs.
 - **Contents:** 225,501 story rows, 20,883 UI keys, 109,148 extra-table items in 15 tables (MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles, names, errors, gacha shop, mini-game, emoji-dialog lines).
-- **v13.4 focus:** 11,574 rows changed/added over v13 (129 over v13.3): Remedial Knights and Highlander unification — Ремедиальные Рыцари instead of «Ремедиал Найтс», Железнодорожная академия Хайлендер instead of «Хайлендер Рейлроуд / Хайлендерская железная дорога / Академия Железной Дороги Хайлендера», Антикварный Серафим instead of «Antique Seraphim», Отряд Фореклоз instead of «Отряд по принудительному взысканию». Earlier: legacy term cleanup (Отряд Фореклоз, Команда старост Геенны, Тринити, Геенны collocations, Майн), canon spellings (Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса), declension of Академия Геенны / Ариуса / Абидоса, Решатель проблем, Команда старост, terminology unification (ученический совет, Отряд правосудия, Отряд Фореклоз, Общество Пандемониума, Шиттимский сундук, Природная Красота), gender/case fixes. v13.1 passed an independent audit in Google AI Mode (`VERDICT: PASS`); v13.2–v13.4 changes passed deterministic guards (0 hits).
+- **v13.5 focus:** 14,964 rows changed/added over v13 (3,423 over v13.4): mass typography and untranslated-terms pass — stutter hyphens, trailing spaces, quote spacing, и.о., Чертёж, Сигуре; ATK→АТК, DEF→ЗАЩ, translated skill terms (This'll Hurt Y'know, Thermite Punch, Buddy Up With Ibuki Today, Heater, Water Cloud, Emergency Vehicle No. 11, Aiding Mindset, Sales, Shellflower), target→цели, pack-details boilerplate, 10 Sensei-gender fixes. Earlier: Ремедиальные Рыцари, Железнодорожная академия Хайлендер, Антикварный Серафим; legacy terms (Отряд Фореклоз, Команда старост Геенны, Тринити, Майн); canon spellings (Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса), declension of Академия Геенны / Ариуса / Абидоса; terminology unification (ученический совет, Отряд правосудия, Общество Пандемониума, Шиттимский сундук, Природная Красота). v13.1 passed an independent audit in Google AI Mode (`VERDICT: PASS`); v13.2–v13.5 changes passed deterministic guards (0 hits).
 - **Usage:** install Python 3.10+ and `sqlcipher3`, then run
   `python tools/apply_translation.py --db "path/to/ExcelDB.db" --key <SQLCipher key hex> --out ExcelDB_ru.db`
   and replace the game's `ExcelDB.db` with the output (backup the original first, close the game).
 - **Checks:** output keeps the original CRC32 and passes `PRAGMA integrity_check`. No game DB, game files or SQLCipher key are included.
-- **Looking for a Blue Archive Russian translation / RU localization patch for Steam Global?** This repository contains the full v13.4 translation data and patcher (story, UI, MomoTalk, skills, subtitles and more).
+- **Looking for a Blue Archive Russian translation / RU localization patch for Steam Global?** This repository contains the full v13.5 translation data and patcher (story, UI, MomoTalk, skills, subtitles and more).
 
 ## Благодарности
 
