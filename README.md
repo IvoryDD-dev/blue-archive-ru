@@ -1,6 +1,6 @@
-# Blue Archive RU — русский перевод Steam Global (v13)
+# Blue Archive RU — русский перевод Steam Global (v13.1)
 
-![Blue Archive RU — русский перевод Steam Global v13](docs/assets/banner.svg)
+![Blue Archive RU — русский перевод Steam Global v13.1](docs/assets/banner.svg)
 
 [![Release](https://img.shields.io/github/v/release/IvoryDD-dev/blue-archive-ru-translation?label=release&style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IvoryDD-dev/blue-archive-ru-translation/total?style=for-the-badge)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases)
@@ -9,7 +9,7 @@
 [![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue?style=for-the-badge)](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
 [![Steam Guide](https://img.shields.io/badge/Steam-Guide-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861909988)
 
-**Скачать русификатор Blue Archive / русский перевод Blue Archive (Steam Global, v13)** — полная локализация английской Steam-версии: сюжет, интерфейс, MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили и патчер.
+**Скачать русификатор Blue Archive / русский перевод Blue Archive (Steam Global, v13.1)** — полная локализация английской Steam-версии: сюжет, интерфейс, MomoTalk, диалоги в лобби, описания событий, навыки, субтитры, профили и патчер.
 
 **Russian translation / RU localization for Blue Archive (Steam Global, English build)** — story, UI, MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles and patcher.
 
@@ -17,28 +17,27 @@
 
 ## Скачать
 
-- **[Релиз v13 (скачать)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13)** — архив `blue-archive-ru-v13.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
+- **[Релиз v13.1 (скачать)](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.1)** — архив `blue-archive-ru-v13.1.zip` (данные перевода, патчер, документация) и контрольные суммы `SHA256SUMS.txt`.
 - Страница проекта: [ivorydd-dev.github.io/blue-archive-ru-translation](https://ivorydd-dev.github.io/blue-archive-ru-translation/)
 - **[Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3861909988)** — инструкция по установке и обсуждение (гайд проходит модерацию Steam).
 - Исходные данные и патчер также лежат в репозитории (`data/`, `tools/`).
 
-## Статус: v13 (полная сборка + аудит качества)
+## Статус: v13.1 (полная сборка + аудит качества)
 
 - **Сюжет:** 225 501 строка (`ScenarioScriptDBSchema`).
-- **Интерфейс:** 20 876 ключей (`LocalizeDBSchema`).
-- **Дополнительные таблицы:** 108 600 строк в 14 таблицах — MomoTalk (`AcademyMessanger`, `CharacterDialog`), диалоги в лобби, описания событий, навыки, субтитры, профили, имена, ошибки, гача-баннеры и мини-игра.
-- **v13 — что исправлено относительно v12:** 6 143 строки данных:
-  - 246 названий предметов/трофеев/костюмов (`LocalizeEtcDBSchema`): латинские имена (`Haruka`, `Shun`, `Kisaki`, `Chesed`, `Binah`, `KAITEN FX Mk.0` и др.) заменены русскими, шаблоны `Defeated …`/`… Trophy` приведены к единому виду;
-  - 1 611 + 39 строк с непереведёнными терминами из глоссария (`FOX`, `Eleph`, `Sugar Rush`, `Sonic`, `Kaiser PMC`, `Crowd Control`, `Terror`, `Swimsuit`, `Hot Spring` и др.);
-  - 906 гендерных заглушек «(а)»/«(ла)»/«(ась)» и ~3 000 ошибок рода в MomoTalk и диалогах (Сэнсэй — мужской род, ученицы — женский; род адресата и склонения проверены отдельными проходами);
-  - 188 UI-строк с заглушками вида «ученицей(ами)», «битву(и)», «карту(ы)» переписаны без скобок (шаблоны «Учениц Абидоса: {2}», «Побед с ученицами C&C: {0}», сокращения времени «ч./дн./сек.»);
-  - 225 строк с mixed-script гомоглифами (`Ариc` → `Арис`, `Вакамo` → `Вакамо`, `Почемy` → `Почему` и др.);
-  - точечные правки формулировок (`Хватит спамить >:(` вместо «Не спамь меня», «Широ и Куро», названия наборов Элеф и т.п.).
+- **Интерфейс:** 20 883 ключа (`LocalizeDBSchema`).
+- **Дополнительные таблицы:** 109 148 строк в 15 таблицах — MomoTalk (`AcademyMessanger`, `CharacterDialog`), диалоги в лобби, описания событий, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра и реплики эмодзи-диалогов (`CharacterDialogEmojiDBSchema`).
+- **v13.1 — что исправлено относительно v13:** 10 235 строк изменено/добавлено (сюжет — 5 227, интерфейс — 424, доп. таблицы — 4 584):
+  - 555 новых строк: `CharacterDialogEmojiDBSchema` — 395, `LocalizeSkillDBSchema` — 110, `LocalizeEtcDBSchema` — 43, UI — 7;
+  - терминология и канон: `Генеральный ученический совет`, `ученик/ученица` и `ученический совет`, `Отряд правосудия`, `Отряд Фореклоз`, `Команда старост` / `Комитет старост`, `Общество Пандемониума`, `Чайная вечеринка`, `Променад Чёрной Черепахи`, `Шиттимский сундук`, `Природная Красота`, `Морская школа Одиссея`, `Золотое Руно`, `Клуб дополнительных занятий`, `Железнодорожная академия Хайлендер`, `Академия Геенна` / `Геенны`, `Шун (маленькая)`;
+  - имена: `Арис` (единое несклоняемое написание, женский род), `Кэй`, `Майн`, `Нацу`, `Бина`, `Отохана Сумирэ`, `Кёямы Кадзусы`, `Аби-Эшу`, `Блю Архив`;
+  - грамматика, род и падежи: исправлены согласования в сотнях строк (Арис — «восстановлена», староста — «пропала»/«старшая», Черино — «задумала», «Сэнсэя похищают», «Сэнсэю удастся», «Т-только» без пробелов вокруг дефиса и т.п.);
+  - смысл, кальки и структура: убраны подмены текста (UI 2581663900 — восстановлен перевод про Синее и Красное Ядра), исправлены кальки и обороты («По ту сторону добра и зла», «вместо Генерального ученического совета», «Искра, за которой гонялась девочка», «щель масс», «снежный конус» и др.), удалён технический префикс `i3;Карин;02;` в строке 139286.
 - **Язык-источник:** только английский (`TextEn` / `En`); структура, теги, плейсхолдеры и переносы строк сохраняются 1:1.
-- **Проверки:** `PRAGMA integrity_check = ok`; CRC32 собранной базы совпадает с оригиналом (`0x56979e10`); сборка из чистой базы через `tools/apply_translation.py`: сюжет 225 501/225 501, UI 20 876/20 876, доп. таблицы 108 600/108 600, пропусков — 0.
+- **Проверки:** `PRAGMA integrity_check = ok`; CRC32 собранной базы совпадает с оригиналом (`0x56979e10`); сборка из чистой базы через `tools/apply_translation.py`: сюжет 225 501/225 501, UI 20 883/20 883, доп. таблицы 109 148/109 148, пропусков — 0. Детерминированные проверки и guard-правила по всему корпусу: 0 срабатываний. Независимая проверка в Google AI Mode: `VERDICT: PASS`.
 - **Живой тест в игре** автоматически не проводился.
 
-Подробности: [docs/STATUS_V13.md](docs/STATUS_V13.md). Машиночитаемые метрики и хэши файлов: [data/manifest.json](data/manifest.json).
+Подробности: [docs/STATUS_V13_1.md](docs/STATUS_V13_1.md). Машиночитаемые метрики и хэши файлов: [data/manifest.json](data/manifest.json).
 
 ## Что внутри
 
@@ -54,6 +53,7 @@ tools/
   fb_tool.py           # разбор/подмена строк в FlatBuffer-блобах
   crc_fix.py           # восстановление CRC32 после правки
 docs/
+  STATUS_V13_1.md            # статус и проверки сборки v13.1
   STATUS_V13.md              # статус и проверки сборки v13
   TRANSLATION_PIPELINE_RU.md # правила перевода и контроля качества
   BUILD_LOG.md               # краткая история сборок
@@ -94,7 +94,7 @@ Steam при обновлении возвращает оригинальную 
 
 ## Ограничения
 
-- `CharacterDialogEmojiDBSchema` не переводится: строки вида `Angry`, `Angry_Nobubble` — внутренние ключи эмодзи, а не отображаемый текст.
+- `CharacterDialogEmojiDBSchema` переведена в v13.1 (395 текстовых реплик); служебные ключи эмодзи (`Angry`, `Angry_Nobubble` и т.п.) остаются как в оригинале.
 - `LocalizeSkillEffectDBSchema` и `LocalizeSkillNewDBSchema` не включены: там только тестовые/`Dummy`-строки и служебный мусор.
 - Имена собственные, хэштеги, коды, обозначения типов оружия (`SR`, `AR`, `SG`, `MG` и т.п.) и часть латинских аббревиатур (`Blu-ray`, `EX`, `HP`, `ATK`, `MomoTalk`) оставлены как в оригинале; имена и термины из глоссария переведены (включая `Eleph` → `Элеф`).
 - В репозитории нет `ExcelDB.db`, игровых файлов и ключа SQLCipher.
@@ -102,7 +102,7 @@ Steam при обновлении возвращает оригинальную 
 ## Частые вопросы (FAQ)
 
 **Где скачать русский перевод Blue Archive для Steam?**
-Готовый архив — в разделе [Releases v13](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13) (`blue-archive-ru-v13.zip`). Там же `SHA256SUMS.txt` для проверки.
+Готовый архив — в разделе [Releases v13.1](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.1) (`blue-archive-ru-v13.1.zip`). Там же `SHA256SUMS.txt` для проверки.
 
 **Как установить русификатор Blue Archive?**
 Распакуй архив, установи Python 3.10+ и `sqlcipher3`, закрой игру, сделай бэкап `ExcelDB.db` и запусти `tools/apply_translation.py --db ... --key ... --out ExcelDB_ru.db`. Затем положи `ExcelDB_ru.db` вместо `ExcelDB.db`. Подробная команда — в разделе [«Как применить»](#как-применить).
@@ -121,7 +121,7 @@ Steam при обновлении возвращает оригинальную 
 
 ## Документация
 
-- [docs/STATUS_V13.md](docs/STATUS_V13.md) — статус, состав и проверки v13.
+- [docs/STATUS_V13_1.md](docs/STATUS_V13_1.md) — статус, состав и проверки v13.1.
 - [docs/TRANSLATION_PIPELINE_RU.md](docs/TRANSLATION_PIPELINE_RU.md) — правила перевода и пайплайн.
 - [docs/BUILD_LOG.md](docs/BUILD_LOG.md) — история сборок.
 
@@ -129,14 +129,14 @@ Steam при обновлении возвращает оригинальную 
 
 Russian fan localization (RU) for **Blue Archive** (Steam Global, English build). The source of meaning and structure is English only; tags, placeholders and line breaks are preserved.
 
-- **Release v13:** [blue-archive-ru-v13.zip](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13) — translation data (`data/`), patcher (`tools/`), docs.
-- **Contents:** 225,501 story rows, 20,876 UI keys, 108,600 extra-table items in 14 tables (MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles, names, errors, gacha shop, mini-game).
-- **v13 focus:** 6,143 rows improved over v12 — localized item/trophy/costume names, glossary terms, gender agreement in MomoTalk/dialogues (Sensei male, students female), UI plural placeholders removed, mixed-script homoglyphs fixed, plus targeted wording fixes.
+- **Release v13.1:** [blue-archive-ru-v13.1.zip](https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13.1) — translation data (`data/`), patcher (`tools/`), docs.
+- **Contents:** 225,501 story rows, 20,883 UI keys, 109,148 extra-table items in 15 tables (MomoTalk, lobby dialogues, event descriptions, skills, subtitles, profiles, names, errors, gacha shop, mini-game, emoji-dialog lines).
+- **v13.1 focus:** 10,235 rows changed/added over v13 (555 new: emoji-dialog lines, skill and etc. strings, UI). Terminology unification (ученический совет, Отряд правосудия, Отряд Фореклоз, Команда старост, Общество Пандемониума, Геенна/Геенны, Шиттимский сундук, Природная Красота), canonical names (Бина, Кэй, Майн, Нацу, Променад Чёрной Черепахи), gender/agreement/case fixes, typo and mistranslation fixes; independent audit `VERDICT: PASS`.
 - **Usage:** install Python 3.10+ and `sqlcipher3`, then run
   `python tools/apply_translation.py --db "path/to/ExcelDB.db" --key <SQLCipher key hex> --out ExcelDB_ru.db`
   and replace the game's `ExcelDB.db` with the output (backup the original first, close the game).
 - **Checks:** output keeps the original CRC32 and passes `PRAGMA integrity_check`. No game DB, game files or SQLCipher key are included.
-- **Looking for a Blue Archive Russian translation / RU localization patch for Steam Global?** This repository contains the full v13 translation data and patcher (story, UI, MomoTalk, skills, subtitles and more).
+- **Looking for a Blue Archive Russian translation / RU localization patch for Steam Global?** This repository contains the full v13.1 translation data and patcher (story, UI, MomoTalk, skills, subtitles and more).
 
 ## Благодарности
 

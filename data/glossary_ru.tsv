@@ -18,11 +18,11 @@ Hoshino	character	Хошино
 Crit DMG	term	Crit DMG
 Shiroko	character	Широко
 Izuna	character	Изуна
-General Student Council	org	Генеральный студсовет
+General Student Council	org	Генеральный ученический совет
 Red Winter	term	Красная Зима
 Makoto	character	Макото
 Kei	character	Кэй
-Justice Task Force	org	Отряд Справедливости
+Justice Task Force	org	Отряд правосудия
 Rio	character	Рио
 Tea Party	term	Чайная вечеринка
 Genryumon	org	Гэнрюмон
@@ -94,7 +94,7 @@ Koharu	character	Кохару
 Ako	character	Ако
 Recollection Lobby	term	Лобби Воспоминаний
 Ninjutsu Research Club	org	Клуб Исследования Ниндзя-искусств
-Engineering Department	org	Инженерный Отдел
+Engineering Department	org	Инженерный отдел
 Kisaki	character	Кисаки
 Reisa	character	Рейса
 Gourmet Research Society	org	Общество Исследования Гурманов
@@ -114,7 +114,7 @@ Satsuki	character	Сацуки
 RABBIT Squad	org	Отряд RABBIT
 Chroma	term	Хрома
 Sisterhood	term	Сестринство
-General Student Council President	term	Президент Генерального Студенческого Совета
+General Student Council President	term	Президент Генерального Ученического Совета
 Koyuki	character	Коюки
 Kivotos Halo Festival	term	Фестиваль Ореола Кивотоса
 Plum Blossom Garden	location	Сад цветущей сливы
@@ -179,7 +179,7 @@ Squad	term	отряд
 Maki	character	Маки
 FOX Squad	term	Отряд FOX
 Hanae	character	Ханаэ
-Student Council	org	Студенческий совет
+Student Council	org	Ученический совет
 Tsubaki	character	Цубаки
 Shiro	character	Широ
 Indoor Warfare	term	бои в помещении
@@ -201,7 +201,7 @@ Umika	character	Умика
 Shunling	character	Шунлинг
 Crowd Control	term	Контроль толпы
 Former Institute	location	Бывший институт
-Abydos Student Council	org	Студенческий совет Абидоса
+Abydos Student Council	org	Ученический совет Абидоса
 Hare	character	Харе
 Dress	term	платье
 Eden Treaty	term	Эдемский договор
@@ -257,7 +257,7 @@ Hikari	character	Хикари
 Medical Emergency Club	org	Клуб Медицинской Помощи
 Eri	character	Эри
 Publishing Department	org	Издательский Отдел
-Student Rep	term	Студенческий Представитель
+Student Rep	term	Ученический Представитель
 Hod	character	Ход
 Sensei. What	term	Сэнсэй
 Benevolent Thief	term	Благородный Вор
@@ -317,10 +317,10 @@ Yukino	character	Юкино
 Red Winter Federal Academy	location	Федеральная академия Красной зимы
 Madam Kisaki	character	Мадам Кисаки
 Security Bureau	org	Бюро безопасности
-Student Guaranteed Recruitment	term	Гарантированный набор студентов
+Student Guaranteed Recruitment	term	Гарантированный набор учеников
 Halo Festival	term	Фестиваль Гало
 Arius Squad	org	Отряд Ариус
-Students	term	Студенты
+Students	term	Ученики
 Maid	term	горничная
 Hibiki	character	Хибики
 Prefectural Council	org	Префектурный совет
@@ -478,7 +478,7 @@ Cheer Squad	term	Чирсквад
 Band	term	Группа
 Kaiser Group	org	Группа Кайзер
 Shield	term	Щит
-Student Guaranteed	term	Гарантированный студент
+Student Guaranteed	term	Гарантированный ученик
 The Prefect Team	term	Команда старост
 The Hyakkaryouran	org	Хьяккарёран
 Goryou Nagusa	character	Горё Нагуса
@@ -525,7 +525,7 @@ Keychains	term	Брелоки
 Bandage	term	Бинт
 On-site Inspection	term	Аудит: Проверка на Месте
 Flower Bud	term	Початок Цветка
-The General Student Council	org	Общий студенческий совет
+The General Student Council	org	Общий ученический совет
 Sorasaki Hina	character	Сорасаки Хина
 Kotone	character	Котоне
 Maia	character	Майя
@@ -561,7 +561,7 @@ Sora	character	Сора
 Saint Justina Council	org	Совет Святой Юстины
 Princess Waraku	character	Принцесса Вараку
 Book of Revelation	term	Книга Откровения
-Student Choice Ticket	term	Билет Выбора Студента
+Student Choice Ticket	term	Билет Выбора Ученика
 False Sanctums	term	Ложные Святилища
 Defense Office	org	Офис Обороны
 Lantern Festival	term	Фестиваль Фонарей
@@ -589,7 +589,7 @@ Tactical Challenge	term	Тактический вызов
 Nozomi	character	Нодзоми
 Kiryuu Kikyou	character	Кирю Кикё
 Kaiser Security	org	Кайзер Секьюрити
-Valley of Student Council Presidents	term	Долина президентов студсоветов
+Valley of Student Council Presidents	term	Долина президентов ученических советов
 Shirasu Azusa	character	Ширасу Азуза
 Mayumi	character	Маюми
 After-School Sweets Gang	org	Внеклассная банда сладкоежек
@@ -637,8 +637,8 @@ Millennium Prize	term	Миллениум Прайз
 Phantom Fable	term	Фантом Фейбл
 Growth Support Pack	term	Пак Поддержки Роста
 Total Assault	term	Тотал Ассолт
-The Justice Task Force	org	Джастис Таск Форс
-The Engineering Department	org	Инжиниринг Департмент
+The Justice Task Force	org	Отряд правосудия
+The Engineering Department	org	Инженерный отдел
 If Sensei	term	Сэнсэй
 Cafe No	term	Кафе №
 President Niya	character	Президент Ния
@@ -785,7 +785,7 @@ Tsubaki and Mimori	character	Цубаки и Мимори
 Tree of Life	term	Древо Жизни
 Exhibition Hall	location	Выставочный Зал
 Post	term	Abyssal_Post
-Acting General Student Council President	term	И.о. Президента Студенческого Совета
+Acting General Student Council President	term	И.о. Президента Ученического Совета
 Hundred Ghost Stories	term	Сто Историй о Призраках
 Sephiroth	term	Сефирот
 Division C	term	Отдел C
@@ -878,7 +878,7 @@ Sensei... It	term	Сэнсэй
 President Rumi	character	Президент Руми
 Drumbarka	character	Друмбарка
 Caren	character	Карен
-Tendou Aris	character	Тэндо Ариc
+Tendou Aris	character	Тэндо Арис
 Cost	term	Стоимость
 Komakaze Rabu	character	Комакадзе Рабу
 Kirifuji Nagisa	character	Кирифудзи Нагиса
@@ -921,7 +921,7 @@ Support	term	Поддержка
 Cover	term	Укрытие
 Damage	term	Урон
 Red Hook Express	org	Ред Хук Экспресс
-The General Student Council President	term	Президент Генерального Студенческого Совета
+The General Student Council President	term	Президент Генерального Ученического Совета
 Ninja	term	Ниндзя
 Exercise	term	Упражнение
 Free	term	Свободный
@@ -949,7 +949,7 @@ Research District	location	Исследовательский район
 Ultimate	term	Ультимейт
 Motomiya Chiaki	character	Мотомия Чиаки
 Miss Misaka	character	Мисс Мисака
-Student Council President	term	Президент студенческого совета
+Student Council President	term	Президент ученического совета
 Ruler of Recklessness	term	Правитель Безрассудства
 Lifeguard	term	Спасатель
 Kuchinashi Yume	character	Кучинаси Юме
@@ -1047,7 +1047,7 @@ Millennium Academy	location	Миллениум Академия
 Black Death Poison	term	Блэк Деф Пойзон
 Frederica Semla	character	Фредерика Семла
 Academy Festival	term	Академический Фестиваль
-Public Safety	term	Паблик Сейфти
+Public Safety	term	Общественная безопасность
 Water Gun Gauntlet	term	Ватер Ган Гонтлет
 Signs	term	Сайнс
 Gunpowder	term	Ганпаудер
@@ -1058,7 +1058,7 @@ Great Hanuma Makoto	character	Великий Ханума Макото
 Sensei. All	term	Сэнсэй
 Federal Investigation Club	org	Федеральный Следственный Клуб: Шале
 Kivotos. It	location	Кивотос
-Aris. I	character	Ариус
+Aris. I	character	Арис
 Chair Makoto	character	Чаир Макото
 Super Arona	character	Супер Арона
 A.N.T.I.O.C.H	term	A.N.T.I.O.C.H.
@@ -1302,7 +1302,7 @@ Delta	term	Дельта
 Excess Recovery	term	Избыточное восстановление
 Confusion. Compulsion	term	Путаница. Принуждение
 Tuesday	term	Вторник
-Student Guaranteed Recruitment Ticket	term	Гарантированный билет набора студента
+Student Guaranteed Recruitment Ticket	term	Гарантированный билет набора ученика
 Decagrammaton Chapter	term	Глава Декаграмматона
 Min	term	Мин
 HONG KONG	location	Гонконг
@@ -1507,7 +1507,7 @@ Inspector	term	Инспектор
 Amachi Niya	character	Амачи Ния
 Sensei... If	term	Сэнсэй
 Red Winter Academy Secretariat	org	Секретариат Академии Красной Зимы
-Valkyrie Public Safety Bureau	org	Бюро Общественной Безопасности Валькирии
+Valkyrie Public Safety Bureau	org	Бюро общественной безопасности Валькирии
 Sensei... That	term	Сэнсэй
 Schale Building	term	Здание Шале
 Nagi and Seia	term	Наги и Сея
@@ -1603,7 +1603,7 @@ Outskirts	location	Окраины
 City of Eridu	location	Город Эриду
 The Same Decision	term	То же решение
 Your Side	term	Твоя сторона
-Abydos Student Council President	term	Президент студсовета Абидоса
+Abydos Student Council President	term	Президент ученического совета Абидоса
 Nagisa and Mika	term	Нагиса и Мика
 Hoping	term	Надеясь
 Kivotos. Sensei	term	Кивотос. Сэнсэй
@@ -1706,7 +1706,7 @@ Artifact Spirit	term	Дух Артефакта
 Regulatory Committee	org	Регуляторный комитет Тринити
 Emperor	term	Император
 Mr. Ghost	character	Мистер Гост
-Student Fighter	term	Студенческий боец
+Student Fighter	term	Ученический боец
 Peking Opera Club and I	org	Клуб Пекинской оперы
 IBUKIII	character	Ибуки
 Background Music Club	org	Клуб фоновой музыки
@@ -1743,7 +1743,7 @@ Nebra Sky Disk	term	Небра Скай Диск
 Eleph of Shiroko	term	Элеф Широко
 Phaistos Disc	term	Диск Фаистос
 Outer District	location	Внешний район
-Student Guaranteed Recruitment Pack	term	Пакет гарантированного набора студентов
+Student Guaranteed Recruitment Pack	term	Пакет гарантированного набора учеников
 Year Anniversary Credit Pack	term	Пакет кредитов годовщины
 Year Anniversary Activity Report Pack	term	Пакет отчёта о деятельности годовщины
 Golden Week Skill Growth Pack	term	Пакет роста навыков Золотой недели (Геенна)
@@ -1801,7 +1801,7 @@ A Suspicious Shadow	term	Подозрительная тень
 As Sensei	term	Сэнсэй
 Sensei and Nagusa	term	Сэнсэй и Нагуса
 Believing	term	Сэнсэй
-Gehenna Student Dining Hall	location	Столовая студентов Геенна
+Gehenna Student Dining Hall	location	Столовая учеников Геенна
 Red Winter Library	location	Красная зимняя библиотека
 The Plum Blossom Garden	location	Сад сливы
 Ono Tsukuyo	character	Оно Цукуё
@@ -1853,7 +1853,7 @@ Kirino and Fubuki	term	Кирино и Фубуки
 Nodoka and Shigure	term	Нодока и Сигуре
 The Prefectural Council	org	Префектурный Совет
 Stygian Ship	term	Стигийский Корабль
-Millennium Engineering Department	org	Инженерный Отдел Миллениума
+Millennium Engineering Department	org	Инженерный отдел Миллениума
 Crab Succession Match	term	Матч Наследования Краба
 Robot Pet	term	Робот-Питомец
 Ogata Kanna	character	Огата Канна
@@ -1964,7 +1964,7 @@ TRUTH	org	TRUTH
 Clues	term	Улики
 Pyroxenes and Packs	term	Пироксены и паки
 Division	term	Дивизион
-Unique Student	term	Уникальный студент
+Unique Student	term	Уникальный ученик
 D Type	term	Тип D
 EFF	term	EFF
 OFF	term	OFF
@@ -1974,7 +1974,7 @@ Forgotten Gods	term	Забытые боги
 Valkyrie Corrections Bureau	org	Бюро исправления Валькирии
 Foreclosure Task Force. It	org	Силы принудительного выселения
 Kaiser General	term	Генерал Кайзер
-Student Council Presidents	term	Председатели студсовета
+Student Council Presidents	term	Председатели ученического совета
 Junction Station	term	Пересадочная станция
 Asuna and Karin	term	Асуна и Карин
 Azusa and Hanako	term	Азуза и Ханако
@@ -2035,7 +2035,7 @@ Unbreakable Spirit	term	Несокрушимый дух
 Lightspeed Suzumi	character	Сузуми Скорость Света
 Spring of UFO	term	Весна НЛО
 Gehenna Cup	term	Кубок Геенна
-Aris and Kei	character	Ариус и Кей
+Aris and Kei	character	Арис и Кей
 Rio and Kei	character	Рио и Кей
 Ibuki. It	term	Ибуки. Ит
 Gehenna. It	location	Геенна. Ит
@@ -2044,7 +2044,7 @@ Trinity Library	location	Библиотека Тринити
 Manaslu	location	Манаслу
 Catherine	character	Кэтрин
 Bald Emperor	term	Лысый Император
-Special Student Friendship Medal	term	Медаль Особого Студенческого Дружбы
+Special Student Friendship Medal	term	Медаль Особого Ученического Дружбы
 Computer Science Bureau	org	Бюро Компьютерных Наук
 Medical Committee	org	Медицинский Комитет
 Sensei. Haha	term	Сэнсэй. Хаха
@@ -2080,7 +2080,7 @@ Shanhaijing. I	location	Шанхайджин
 Sensei. Perhaps	term	Сэнсэй
 Kivotos. Besides	location	Кивотос
 Magicaliber	term	Мэджикалибер
-Schale Student Rep	term	Студенческий представитель Шале
+Schale Student Rep	term	Ученический представитель Шале
 Pandemonium Society. It	org	Общество Пандемониума
 Pledge	term	Клятва
 Fukuwarai	term	Фукуварай
@@ -2127,7 +2127,7 @@ Cathedral of Communion	term	Собор Причастия
 Sensei. Our	term	Сэнсэй
 Ambrosius	term	Амброзиус
 Security and Public Peace Bureaus	term	Бюро безопасности и общественного порядка
-Kivotos General Student Council	term	Общий студенческий совет Кивотоса
+Kivotos General Student Council	term	Общий ученический совет Кивотоса
 Treasury	org	Казначейство
 Saki. What	character	Саки
 Upalupa Great Battle	term	Великая битва Упалупа
@@ -2157,7 +2157,7 @@ Furihata Mayumi	character	Фурихата Маюми
 Ibuki. You	character	Ибуки
 Broadcasting Club	org	Клуб Вещания
 TRUE	org	TRUE
-Gehenna Student Council Intelligence Committee	org	Комитет Разведки Студенческого Совета Геенны
+Gehenna Student Council Intelligence Committee	org	Комитет Разведки Ученического Совета Геенны
 MAKOTO	character	Макото
 C President	term	Президент C&C
 Dragon Duster	term	Драконий Пылесос
@@ -2245,7 +2245,7 @@ Sided Dice	term	Кубик с 10 гранями
 Choice Pack	term	Пак выбора
 Year Anniversary EX Skill Growth Pack	term	Пак роста EX навыков годовщины
 Year Anniversary Skill Growth Pack	term	Пак роста навыков годовщины
-Regular Recruitment Student	term	Студент обычного набора
+Regular Recruitment Student	term	Ученик обычного набора
 Super Shrimp Machine Gun	term	Супер креветочная пулемёт
 Reduces KAITEN FX Mk	term	КАЙТЕН FX Mk
 Ultra Cap Shield	term	Ультра Кап Щит
@@ -2346,14 +2346,14 @@ Miko	term	Мико
 Water Time	term	Водное время
 Aqua Seal	term	Аква Сил
 The Kaiser Corporation	org	Корпорация Кайзер
-Aris and I	character	Ариус
+Aris and I	character	Арис
 Wait. Is	org	Тринити
 Notebook	term	тетрадь
 Scared	org	Хьяккарёран
 Nagisa and I	org	Шале
 Renge and I	term	Рэнгэ и я
 Ramen	term	Рамен
-Millennium Student	term	Студент Миллениума
+Millennium Student	term	Ученик Миллениума
 Action Count	term	Счётчик действий
 Total Assault Ticket	term	Билет на общий штурм
 Dessert Cafe	location	Кафе десертов
@@ -2446,7 +2446,7 @@ White & Mason	org	Уайт и Мэйсон
 Blue Hole	location	Голубая дыра
 Red Core	term	Красное ядро
 Yellow Core	term	Желтое ядро
-Student Recruitment	term	Вербовка студентов
+Student Recruitment	term	Вербовка учеников
 Rate Info	term	Информация о шансах
 Mission Data	term	Данные миссии
 Capture	term	Захват
@@ -2649,7 +2649,7 @@ Akane and Karin	character	Аканэ и Карин
 Misaki and Hiyori	character	Мисаки и Хиори
 Bodensatz	term	Бодензац
 At Red Winter Academy	location	Красная Зимняя Академия
-Student Dining Hall	location	Столовая для студентов
+Student Dining Hall	location	Столовая для учеников
 Mudflats	location	Грязевые отмели
 Arius-style	location	Ариус
 Erika and Kirara	character	Эрика и Кирара
@@ -2673,7 +2673,7 @@ Shinon	character	Шинон
 Pater Faction	org	Фракция Патер
 FAUST	character	Фауст
 Oki Aoi	character	Оки Аой
-Student Council President Yume	character	Президент студенческого совета Юме
+Student Council President Yume	character	Президент ученического совета Юме
 Nagusa. You	character	Нагуса
 Gate of Peace	term	Врата Мира
 Myouraku Caren	character	Мёураку Карен
@@ -2733,11 +2733,11 @@ Enemy HP Increase	term	Увеличение HP Врага
 DIVE	term	DIVE
 ON AIR	location	Геенна
 RANK	term	Ранг
-GENERAL STUDENT COUNCIL OFFICER	term	Офицер Генерального студенческого совета
-SHANHAIJING STUDENT	term	Студент Шанхайджин
+GENERAL STUDENT COUNCIL OFFICER	term	Офицер Генерального ученического совета
+SHANHAIJING STUDENT	term	Ученик Шанхайджин
 SAYA	character	Сая
 SHUN	character	Шун
-WILDHUNT STUDENT	term	Студент Вайлдхант
+WILDHUNT STUDENT	term	Ученик Вайлдхант
 AGNUS DEI	term	Агнус Деи
 ORCA	term	Орка
 AREA	term	Зона
@@ -2746,13 +2746,13 @@ TAIWAN	term	Тайвань/Гонконг/Макао
 RUMI	character	Руми
 BUNNY GUARD	term	Кроличья охрана
 BLACK FANG	term	Черный Клык
-GENERAL STUDENT COUNCIL ID	org	Общий студенческий совет
+GENERAL STUDENT COUNCIL ID	org	Общий ученический совет
 WHITE BUNNY	term	Уайт Банни
 THE GUARD	term	Страж
 THE LABOR	term	Труд
 THE CITIZEN	term	Гражданин
 THE CHILD	term	Ребенок
-HYAKKIYAKO STUDENT	term	Студент Хьяккияко
+HYAKKIYAKO STUDENT	term	Ученик Хьяккияко
 PINA	character	Пина
 KAEDE	character	Каэде
 TSUBAKI	character	Цубаки

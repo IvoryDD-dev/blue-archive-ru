@@ -1,6 +1,6 @@
 {
   "project": "Blue Archive RU",
-  "version": "v13",
+  "version": "v13.1",
   "source": "Blue Archive Steam Global (English ExcelDB)",
   "source_language": "EN",
   "generated_at": "2026-12-25",
@@ -9,24 +9,24 @@
       "file": "story_ru.jsonl.gz",
       "rows": 225501,
       "format": "{\"rowid\",\"gid\",\"en\",\"ru\"}",
-      "sha256": "68888eb8c5041ddf768c53e1f59b87fb36356fccde111e3999ef96022895e4a6",
-      "size": 13255128
+      "sha256": "4eede9022c731ba6fc7dc2172b777deae03dae61182d95784538863f24ab1547",
+      "size": 13250488
     },
     "ui": {
       "file": "ui_ru.jsonl.gz",
-      "rows": 20876,
+      "rows": 20883,
       "format": "{\"key\",\"en\",\"ru\"}",
-      "sha256": "8c3531439ad9ea65d58af38b9a75aef1045297c5b5fecdd1e372483ec99b72d3",
-      "size": 1130783
+      "sha256": "a43a2c78d654ea30066cc165f57beac1b6d54ef84ee6a0d964a60bedcd86fe16",
+      "size": 1131206
     },
     "extra": {
       "file": "extra_ru.jsonl.gz",
-      "items": 108600,
+      "items": 109148,
       "tables": {
         "CharacterDialogDBSchema": 12333,
         "AcademyMessangerDBSchema": 16363,
-        "LocalizeEtcDBSchema": 11326,
-        "LocalizeSkillDBSchema": 30841,
+        "LocalizeEtcDBSchema": 11369,
+        "LocalizeSkillDBSchema": 30951,
         "CharacterDialogEventDBSchema": 8563,
         "CharacterDialogSubtitleDBSchema": 6920,
         "CharacterVoiceSubtitleDBSchema": 7807,
@@ -36,25 +36,27 @@
         "LocalizeGachaShopDBSchema": 3610,
         "LocalizeCharProfileDBSchema": 6048,
         "CharacterDialogBattlePassDBSchema": 75,
-        "MinigameJankenVoiceDBSchema": 51
+        "MinigameJankenVoiceDBSchema": 51,
+        "CharacterDialogEmojiDBSchema": 395
       },
       "format": "{\"table\",\"rowid\",\"slot\",\"target_pos\",\"en\",\"ru\"}",
-      "sha256": "22b724b8e4f751652373050b5db67a7182cbbe9e01e77c9568177e0b8e4cc369",
-      "size": 3721635
+      "sha256": "8f5808be2ed6e6732ba2761dedae50cb7e3c41b170769da786fdf24c12a38558",
+      "size": 3735423
     }
   },
   "staged_db_check": {
-    "size": 427442180,
-    "sha256": "640586b4b4b127c19cf6e40c2554b7cbb90a0a6818dbcf518f1918921f804a01",
+    "size": 427450372,
+    "sha256": "158885e520c6f4df8338c1a4bbcd917bae45733b46e685ca3ce2b899bba4cac1",
     "crc32": "0x56979e10",
     "integrity_check": "ok"
   },
   "notes": [
     "Applied on clean English ExcelDB.db of the matching game version.",
     "Patcher restores original CRC32 after edits; CRC is checked by the game.",
-    "CharacterDialogEmojiDBSchema is excluded (internal emoji asset keys).",
     "LocalizeSkillEffectDBSchema / LocalizeSkillNewDBSchema are excluded (test/Dummy/junk only).",
     "SQLCipher key and game database files are not included.",
-    "v13 (2026-12-25): quality audit fixes over v12 — 6,143 rows changed (story 327, UI 581, extra 5,235): item/trophy/costume names, glossary terms, gender agreement, UI plural placeholders, mixed-script homoglyphs, targeted wording."
+    "v13 (2026-12-25): quality audit fixes over v12 — 6,143 rows changed (story 327, UI 581, extra 5,235): item/trophy/costume names, glossary terms, gender agreement, UI plural placeholders, mixed-script homoglyphs, targeted wording.",
+    "CharacterDialogEmojiDBSchema (395 items) is included starting v13.1.",
+    "v13.1 (2026-12-25): quality follow-up over v13 — 10,235 rows changed/added (9,680 changed + 555 new: CharacterDialogEmojiDBSchema 395, LocalizeEtcDBSchema 43, LocalizeSkillDBSchema 110, UI 7); terminology unification (ученический совет, Отряд правосудия, Отряд Фореклоз, Команда старост, Геенна/Геенны, Шиттимский сундук, Природная Красота), canonical names (Бина, Кэй, Майн, Нацу, Железнодорожная академия Хайлендер, Променад Чёрной Черепахи), gender/agreement/case fixes, typo and mistranslation fixes, guard checks = 0; independently verified VERDICT: PASS (Google AI Mode)."
   ]
 }
