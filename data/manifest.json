@@ -1,6 +1,6 @@
 {
   "project": "Blue Archive RU",
-  "version": "v13.2",
+  "version": "v13.3",
   "source": "Blue Archive Steam Global (English ExcelDB)",
   "source_language": "EN",
   "generated_at": "2026-12-25",
@@ -9,15 +9,15 @@
       "file": "story_ru.jsonl.gz",
       "rows": 225501,
       "format": "{\"rowid\",\"gid\",\"en\",\"ru\"}",
-      "sha256": "931dc035676db7db8d7b9e43747782110e1d3aa15fbd01131765646cf7634a7b",
-      "size": 13250259
+      "sha256": "420a6c31d51e88e619f8fccc56b24200854ed021f9b6053817e297757709dc76",
+      "size": 13249978
     },
     "ui": {
       "file": "ui_ru.jsonl.gz",
       "rows": 20883,
       "format": "{\"key\",\"en\",\"ru\"}",
-      "sha256": "b6a42ea05ae8ca74ef32ac67b44fb89219543d641880343906ea1d9658454bc9",
-      "size": 1131113
+      "sha256": "354253d6030c5dc6f8f384929526200f87a89c8fa4a2e3474aeb90ba4852e1e7",
+      "size": 1131046
     },
     "extra": {
       "file": "extra_ru.jsonl.gz",
@@ -40,13 +40,13 @@
         "CharacterDialogEmojiDBSchema": 395
       },
       "format": "{\"table\",\"rowid\",\"slot\",\"target_pos\",\"en\",\"ru\"}",
-      "sha256": "0a492fdb80fa6191295a0778367600b893f5e953f4d5ce28c9ffc969913366b8",
-      "size": 3735411
+      "sha256": "8de1ae7215492cc2b0b331e0ba689e109f0fb9de70a067bc26bbc8c2368ba6cd",
+      "size": 3735335
     }
   },
   "staged_db_check": {
     "size": 427450372,
-    "sha256": "90dab9b5c8789a33d9908c192acae1ae25f78c7c57f6c3445a351871f89305f7",
+    "sha256": "b41e35a05d0b51d1257e06741129cb38ab0a9954fd5839f2f21bb8a2d3972053",
     "crc32": "0x56979e10",
     "integrity_check": "ok"
   },
@@ -58,6 +58,7 @@
     "v13 (2026-12-25): quality audit fixes over v12 — 6,143 rows changed (story 327, UI 581, extra 5,235): item/trophy/costume names, glossary terms, gender agreement, UI plural placeholders, mixed-script homoglyphs, targeted wording.",
     "CharacterDialogEmojiDBSchema (395 items) is included starting v13.1.",
     "v13.1 (2026-12-25): quality follow-up over v13 — 10,235 rows changed/added (9,680 changed + 555 new: CharacterDialogEmojiDBSchema 395, LocalizeEtcDBSchema 43, LocalizeSkillDBSchema 110, UI 7); terminology unification (ученический совет, Отряд правосудия, Отряд Фореклоз, Команда старост, Геенна/Геенны, Шиттимский сундук, Природная Красота), canonical names (Бина, Кэй, Майн, Нацу, Железнодорожная академия Хайлендер, Променад Чёрной Черепахи), gender/agreement/case fixes, typo and mistranslation fixes, guard checks = 0; independently verified VERDICT: PASS (Google AI Mode).",
-    "v13.2 (2026-12-25): full-corpus consistency pass — 1,166 rows changed vs v13.1 (story 636, UI 216, extra 314) and 11,250 vs v13: spelling/canon unification (Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса), declension of Академия Геенны, района/школы/пустыни Абидоса, Ариуса, Решатель проблем, Команда старост; guard checks = 0."
+    "v13.2 (2026-12-25): full-corpus consistency pass — 1,166 rows changed vs v13.1 (story 636, UI 216, extra 314) and 11,250 vs v13: spelling/canon unification (Хошино, Сэрика, Азуза, Хьяккияко, Хяккарёран, Тинацу, Отохана, Кадзуса), declension of Академия Геенны, района/школы/пустыни Абидоса, Ариуса, Решатель проблем, Команда старост; guard checks = 0.",
+    "v13.3 (2026-12-25): legacy terminology cleanup — 229 rows changed vs v13.2 (story 129, UI 50, extra 50), 11,455 vs v13: Отряд Фореклоз variants (группа/спецназ/спецподразделение/оперативная группа по выселению), Команда старост Геенны (Отряд префектуры Геенна), Тринити (Тринити Генерал/Общая школа/Общее училище), Геенна→Геенны in collocations, Мине→Майн (Mine), Академия Геенны, Club sweets after school; guard checks = 0."
   ]
 }
