@@ -11,7 +11,7 @@ Shanhaijing	term	Шанхайджин
 Pandemonium Society	org	Общество Пандемониума
 Hyakkaryouran	term	Хяккарёран
 Arius	term	Ариус
-Swimsuit	term	Купальник
+Swimsuit	term	купальник
 Prefect Team	term	Команда Старост
 Abydos	term	Абидос
 Hoshino	character	Хошино
@@ -44,9 +44,9 @@ Seia	character	Сея
 Aru	character	Ару
 Red Winter Academy	org	Академия Красной Зимы
 Chise	character	Чисэ
-Seminar	term	Семинар
+Seminar	term	семинар
 ATK SPD	term	Скорость АТК
-Black Tortoise Promenade	location	Променад Черного Черепахи
+Black Tortoise Promenade	location	Променад Чёрной Черепахи
 Azusa	character	Азуза
 DEF	term	DEF
 Nagisa	character	Нагиса
@@ -117,10 +117,10 @@ Sisterhood	term	Сестринство
 General Student Council President	term	Президент Генерального Студенческого Совета
 Koyuki	character	Коюки
 Kivotos Halo Festival	term	Фестиваль Ореола Кивотоса
-Plum Blossom Garden	location	Сад Цветущей Сливы
+Plum Blossom Garden	location	Сад цветущей сливы
 Hot Springs Department	org	Отдел Горячих Источников
 Valkyrie Police School	org	Полицейская Школа Валькирия
-Urban Warfare	term	Городская Боевая Тактика
+Urban Warfare	term	городские бои
 Recruitment Ticket	term	Билет Рекрутирования
 Tsurugi	character	Цуруги
 Asuna	character	Асуна
@@ -130,7 +130,7 @@ Head Prefect	term	Староста
 Nagi	character	Наги
 Kaiser	character	Кайзер
 Mine	character	Майн
-Field Warfare	term	Полевые Бои
+Field Warfare	term	полевые бои
 Mutsuki	character	Муцуки
 Iori	character	Иори
 Sumire	character	Сумирэ
@@ -169,20 +169,20 @@ Misaki	character	Мисаки
 Airi	character	Айри
 Miyu	character	Мию
 Natsu	character	Нацу
-Special	term	Специальный
+Special	term	особый
 Corrections Bureau	org	Бюро исправлений
 Akane	character	Аканэ
 Kayoko	character	Кайоко
 Mimori	character	Мимори
 Meru	character	Мэру
-Squad	term	Отряд
+Squad	term	отряд
 Maki	character	Маки
 FOX Squad	term	Отряд FOX
 Hanae	character	Ханаэ
 Student Council	org	Студенческий совет
 Tsubaki	character	Цубаки
 Shiro	character	Широ
-Indoor Warfare	term	Бой в помещении
+Indoor Warfare	term	бои в помещении
 Helmet Gang	term	Банда в шлемах
 Hinata	character	Хината
 Ohr	character	Охр
@@ -203,7 +203,7 @@ Crowd Control	term	Контроль толпы
 Former Institute	location	Бывший институт
 Abydos Student Council	org	Студенческий совет Абидоса
 Hare	character	Харе
-Dress	term	Платье
+Dress	term	платье
 Eden Treaty	term	Эдемский договор
 Mushiqueen	term	Мушиквин
 Sena	character	Сэна
@@ -224,7 +224,7 @@ Momiji	character	Момидзи
 Geburah	term	Гебура
 Chesed	term	Хесед
 Megu	character	Мегу
-Grand Assault	term	Гран Ассолт
+Grand Assault	term	Гранд Ассолт
 Helmet Gangsters	org	Бандиты в шлемах
 Beach Shack	location	Пляжная хижина
 Kasumi	character	Касуми
@@ -273,7 +273,7 @@ Niko	character	Нико
 Ms. Rio	character	Мисс Рио
 Peking	location	Пекин
 Special Students	term	Особые ученики
-Kaiser PMC	org	Кайзер ПМС
+Kaiser PMC	org	ЧВК «Кайзер»
 Super Phenomenon Task Force	org	Отряд по сверхъестественным явлениям
 Shuro	character	Шуро
 Glacial Sea	location	Ледяное море
@@ -301,11 +301,11 @@ Nyao Foods	org	Няо Фудс
 Hot Springs Resort No	term	Курорт Горячих Источников №
 Area	term	Зона
 Armed	term	Вооружённый
-Hot Spring	term	Горячие Источники
+Hot Spring	term	горячий источник
 Kihehe	term	Кихехе
 Plana	character	Плана
 Director	term	Директор
-Bunny	term	Зайка
+Bunny	term	Банни
 Executive Committee	org	Исполнительный комитет
 Yesod	term	Йесод
 Momo Friends	term	Друзья Момо
@@ -321,7 +321,7 @@ Student Guaranteed Recruitment	term	Гарантированный набор с
 Halo Festival	term	Фестиваль Гало
 Arius Squad	org	Отряд Ариус
 Students	term	Студенты
-Maid	term	Горничная
+Maid	term	горничная
 Hibiki	character	Хибики
 Prefectural Council	org	Префектурный совет
 Avant Guard	org	Авангард
@@ -359,15 +359,15 @@ Chairman Marina	character	Председатель Марина
 Striker	term	Страйкер
 Netzach	term	Нетцах
 Trans-Desert Railway	location	Транс-Пустынная Железная Дорога
-Valentine	term	День Святого Валентина
+Valentine	term	День святого Валентина
 Vulcan	term	Вулкан
 Thermite Pink	term	Термит Пинк
 Kanoe	character	Каноэ
-Recovery Boost	term	Усиление Восстановления
+Recovery Boost	term	Усиление восстановления
 Frenzy MAX	term	Френзи МАКС
 Island	location	Остров
 Kronos	term	Кронос
-Kaitengers	term	Кайтэнджерс
+Kaitengers	term	Кайтэнджеры
 Mystic Effectiveness	term	Мистическая Эффективность
 Otogi	character	Отоги
 Kurumi	character	Куруми
@@ -412,7 +412,7 @@ Athletics Training Club	org	Клуб Атлетической Тренировк
 Fuyu	character	Фую
 Meruri	character	Меруи
 Yatoura Village	location	Деревня Ятора
-Recruitment	term	Рекрутмент
+Recruitment	term	Набор
 Free Trade Cartel	org	Картель Свободной Торговли
 Deep Ones	term	Глубокие
 Artifact Spirits	term	Духи Артефактов
@@ -454,14 +454,14 @@ Gehenna Heritage League	org	Лига наследия Геенна
 When Sensei	term	Сэнсэй
 Miss Kokuriko	character	Мисс Кокурико
 Kyoyama Kazusa	character	Кёяма Казуса
-Track	term	Трек
+Track	term	трек
 Camp	term	Лагерь
 Hyakkiyako Academy	location	Академия Хьяккияко
 Ivan Kupala	term	Иван Купала
 Missile	term	Ракета
 KAITEN FX Mk	term	КАЙТЕН FX Mk
 NK Ultra Project	term	Проект NK Ultra
-Light	term	Свет
+Light	term	лёгкий
 Instructor Kokona	character	Инструктор Кокона
 Beyond	term	Путь за грань
 FOX EATS	term	FOX EATS
@@ -479,13 +479,12 @@ Band	term	Группа
 Kaiser Group	org	Группа Кайзер
 Shield	term	Щит
 Student Guaranteed	term	Гарантированный студент
-Blue Archive	term	Голубой Архив
 The Prefect Team	term	Команда старост
 The Hyakkaryouran	org	Хьяккарёран
 Goryou Nagusa	character	Горё Нагуса
 Allied Hyakkiyako Academy	org	Объединённая академия Хьяккияко
 Chief Officer	term	Главный офицер
-Crit RES	term	Сопротивление Крита
+Crit RES	term	Сопротивление криту
 Morimori	term	Моримори
 Pajamas	term	Пижамы
 Kaitenger	term	Кайтэнгер
@@ -519,9 +518,9 @@ Sweet Crepes	term	Сладкие Крепы
 Temperance and Etiquette	term	Мандат: Умеренность и Этикет
 Protein Shake	term	Протеиновый Шейк
 Watermelon Slice	term	Кусок Арбуза
-Sugary Magic Powers	term	Сладкие Магические Силы
+Sugary Magic Powers	term	Сахарные магические силы
 Is Ninja Attire	term	Ниндзя Атрибутика
-Dedicated Sniper Stance	term	Позиция Посвящённого Снайпера
+Dedicated Sniper Stance	term	Стойка снайпера
 Keychains	term	Брелоки
 Bandage	term	Бинт
 On-site Inspection	term	Аудит: Проверка на Месте
@@ -531,7 +530,7 @@ Sorasaki Hina	character	Сорасаки Хина
 Kotone	character	Котоне
 Maia	character	Майя
 Shinecat	character	Шайнкэт
-Relationship Rank	term	Ранг отношений
+Relationship Rank	term	Уровень отношений
 Tech Notes	term	Технические заметки
 Akeboshi Himari	character	Акебоши Химари
 Twilight Temple	location	Храм Сумерек
@@ -541,7 +540,7 @@ Basic Skills	term	Основные навыки
 The Black Tortoise Promenade	location	Прогулочная зона Черной Черепахи
 Director Kanna	character	Директор Канна
 Yurizono Seia	character	Юризоно Сея
-Limit Breakthrough	term	Прорыв Лимита
+Limit Breakthrough	term	Прорыв предела
 D.U. Shiratori City	location	D.U. Ширатори Сити
 Pursuers	org	Преследователи
 Kokuriko	location	Кокурико
@@ -568,7 +567,7 @@ Defense Office	org	Офис Обороны
 Lantern Festival	term	Фестиваль Фонарей
 Hero Maid	term	Героическая Горничная
 Carnival	term	Карнавал
-Mystic Unlock	term	Мистическое Разблокирование
+Mystic Unlock	term	Открытие мистика
 The Pandemonium Society	org	Общество Пандемониума
 Research Part	term	Часть Исследования
 Special Eleph Pack	term	Специальный Пакет Eleph
@@ -595,7 +594,7 @@ Shirasu Azusa	character	Ширасу Азуза
 Mayumi	character	Маюми
 After-School Sweets Gang	org	Внеклассная банда сладкоежек
 Gehenna Party	term	Вечеринка Геенны
-Miracle	term	Чудо
+Miracle	term	чудо
 Feral Hound	term	Дикий пёс
 Chief Officer Rin	term	Главный офицер Рин
 Ebisu	location	Эбису
@@ -608,7 +607,7 @@ Abydos Foreclosure Task Force	org	Отряд по ликвидации зало�
 Chief of Defense	term	Начальник обороны
 Highlander Academy	location	Академия Хайлендер
 Emergency Response Committee	org	Комитет по чрезвычайным ситуациям
-Plum Blossom	location	Плам Блоссом
+Plum Blossom	location	Цветущая слива
 Intelligence Committee	org	Комитет разведки
 Sensei. And	term	Сэнсэй
 Sensei. To	term	Сэнсэй
@@ -623,7 +622,7 @@ Item	term	Предмет
 Hell	term	Ад
 Odyssey Maritime School	org	Одисси Маритайм Скул
 Supernova	term	Супернова
-Peach Blossom Spring	location	Пич Блоссом Спринг
+Peach Blossom Spring	location	Персиковый источник
 Date Meowru	character	Дэйт Мяуру
 Misaka	character	Мисака
 Tyke Syndrome	term	Тайк Синдром
@@ -648,7 +647,7 @@ Zone	term	Зона
 Ayumu	character	Аюму
 Captain Mine	character	Капитан Майн
 Sunaookami Shiroko	character	Сунаоками Сироко
-Kaiser Industries	org	Промышленность Кайзера
+Kaiser Industries	org	Корпорация «Кайзер»
 PMC Excavation Site	location	Раскопки PMC
 Entrance	location	Вход
 Ryuuge Kisaki	character	Рюгэ Кисаки
@@ -658,10 +657,10 @@ Guaranteed Recruitment	term	Гарантированный набор
 False Sanctum	location	Ложное святилище
 D.U.	org	D.U.
 Wildhunt Academy	org	Академия Вайлдхант
-Hardcore	term	Хардкор
+Hardcore	term	хардкор
 Helmet Gangster	term	Хелмет Гангстер
 Thermite White	term	Термит Уайт
-Cafe	term	Кафе
+Cafe	term	кафе
 Guaranteed Roll	term	Гарантированный бросок
 Lore	term	Лор
 Chief Secretary Tomoe	character	Главный секретарь Томоэ
@@ -703,7 +702,7 @@ Emperor Lionmaru	character	Император Лионмару
 Dice Race. This	term	Игра в кости
 Pick-Up Acquisition Special Eleph Pack	term	Пакет специального набора Элеф
 The Sisterhood	org	Сестринство
-Weekly Pandemonium Society	org	Общество Еженедельного Беспорядка
+Weekly Pandemonium Society	org	Еженедельник Общества Пандемониума
 Formation	term	Формация
 The Eastern Alchemy Society	org	Общество Восточной Алхимии
 Misaka Mikoto	character	Мисака Микото
@@ -731,7 +730,7 @@ Mimesises	term	Мимезисы
 Special Armor	term	Специальная броня
 Division A	term	Отделение А
 Division B	term	Отделение Б
-Advanced	term	Продвинутый
+Advanced	term	продвинутый
 Dragon Palace	location	Драконий дворец
 Guide of Chroma	term	Проводник Хромы
 Shiba Dog Wang Wang	character	Шиба Дог Ванг Ванг
@@ -739,7 +738,6 @@ Sensei. Thanks	term	Сэнсэй
 Firewall	term	Фаервол
 Sensei. No	term	Сэнсэй
 Sensei. Even	term	Сэнсэй
-Sion	character	Сион
 Exploding Shurikens	term	Взрывные сюрикены
 President Yume	character	Президент Юме
 Maven of Meal Service	term	Мастер столовой
@@ -747,7 +745,7 @@ EX Skill Damage	term	Урон EX навыка
 Increases Crit	term	Crit
 Decreases Crit DMG RES	term	Crit DMG RES
 Eye	term	Глаз
-Chocolate	term	Шоколад
+Chocolate	term	шоколад
 Hearing	term	Председатель слушаний
 Skill Growth Pack	term	Пакет роста навыков
 Cooking	term	Кулинария
@@ -769,7 +767,7 @@ Normal Attacks	term	Обычные Атаки
 Tidal Wyrm	term	Приливный Дракон
 Tactical Training Blu-ray	term	Тактический Тренировочный Blu-ray
 Aoi	character	Аой
-Engine	term	Двигатель
+Engine	term	двигатель
 Front	term	Фронт
 Trinity Carnival	term	Карнавал Тринити
 Miyaguchi	character	Миягути
@@ -830,8 +828,8 @@ Mackerel Curry	term	Секретное оружие: Mackerel Curry
 Grants Taunt	term	Грантс Таунт
 Successful Protection	term	Успешная Защита
 The True Leader of Gehenna	term	Истинный Лидер Геенна
-Quick Load	term	Быстрая Перезарядка
-Crossfire	term	Перекрестный Огонь
+Quick Load	term	Быстрая перезарядка
+Crossfire	term	Перекрёстный огонь
 Grand Prize	term	Главный Приз
 Health and Hearth	term	Здоровье и Домашний Очаг
 Frag Grenade	term	Осколочная Граната
@@ -849,7 +847,7 @@ Each Watermelon Slice	term	Каждый Кусочек Арбуза
 Heavy Armor Striker	term	Тяжелый Бронебойщик
 Past Life	term	Прошлая Жизнь
 Michirunyaaaaw	character	Мичируньяаау
-Ninja Walking	term	Ниндзя Ходьба
+Ninja Walking	term	Поступь ниндзя
 Dual Wielding Energy Pistols	term	Двойное Энергетическое Пистолеты
 Dual Energy Pistol	term	Двойной Энергетический Пистолет
 Increases Energy Charge	term	Увеличение Заряда Энергии
@@ -934,7 +932,7 @@ Into the Abydos Desert Part	term	Пустыня Абидос
 Kyrie	character	Кириэ
 Kaiser Construction	org	Кайзер Констракшн
 Defense Type	term	Тип защиты
-Sweep	term	Свитп
+Sweep	term	Зачистка
 Neo-Avant Guard	org	Нео-Авант Гард
 President Hina	character	Президент Хина
 Secretary	term	Секретарь
@@ -987,19 +985,17 @@ The Fury of Set	term	Ярость Сета
 Joint Firing Drill	term	Совместный огневой учёт
 Between	term	Между мечтой и миражом
 Surprisingly	location	Миллениум
-Man	term	Человек Хаоса
 Shadow	term	Даат, Мудрость Бездны, окутанная Тенью
 A Day	term	День из жизни Серики
 Medicine	term	Медицина
 Final Restriction Release	term	Финальное снятие ограничений
 The Tea Party	org	Чайная вечеринка
-Purginator No	term	Пургинатор №2
+Purginator No	term	Пургинатор №
 Go-Home Club	org	Го-Хоум Клуб
 Classroom	location	Классная комната бывшего института Академии Геенна 2
 The Helmet Gang	org	Банда Шлемов
 White Tiger Park	location	Парк Белого Тигра
 Senior Administrator Ako	character	Старший администратор Ако
-Divi	term	Divi:Sion Система
 Kata-Kata Helmet Gang	org	Банда Шлемов Ката-Ката
 Thugs	term	Головорезы
 Stadium	location	Стадион, трибуна первого основания
@@ -1026,7 +1022,7 @@ Thief King	term	Король Воров
 Ushio Noa	character	Усио Ноа
 Konoe Mina	character	Коноэ Мина
 Wavecat	term	Вейвкэт
-Shop	term	Магазин
+Shop	term	магазин
 Kawaru Shinon	character	Кавару Шинон
 Chief of Staff	term	Начальник штаба
 Ultimate Rare Card	term	Ультимативная Редкая Карта
@@ -1080,9 +1076,9 @@ Clone	term	Клон
 The Game Development Department	org	Отдел разработки игр
 The Yin-Yang Club	org	Клуб Инь-Ян
 Following	org	Абидос
-Growth CH	term	Рост CH
+Growth CH	term	Канал роста
 Kinugawa Kasumi	character	Кинугава Касуми
-Athena-	character	Афина-3
+Athena-	character	Афина-
 Inarizushi	term	Инаридзуси
 The Shittim Chest	term	Шиттимский сундук
 Rigatoni Family	org	Семья Ригатони
@@ -1108,7 +1104,7 @@ Yuuka and Noa	term	Юука и Ноа
 Renge and Kikyou	term	Ренге и Кикё
 Big Sister Algorithm	term	Алгоритм Старшей Сестры
 Game Development Department Room	location	Комната Отдела Разработки Игр
-Red Bear	location	Ред Беар
+Red Bear	location	Красный Медведь
 Sales Manager	term	Менеджер по продажам
 Yakushi Saya	character	Якүси Сая
 Golconde	character	Голконд
@@ -1212,7 +1208,7 @@ Draw	term	Тянуть
 The RABBIT Squad	org	Отряд RABBIT
 Breaking	org	Общество Пандемониума
 Operational Plan	term	Оперативный план
-Magical Girl Heavy Caliber	term	Магический Девочка Тяжелый Калибр
+Magical Girl Heavy Caliber	term	Девочка-волшебница: тяжёлый калибр
 Cold	character	Холодный
 Scrimmage	term	Учебный матч
 Double O	term	Двойной О
@@ -1242,7 +1238,7 @@ Commissions	term	Комиссии
 Aur	term	Аур
 Splash Helmet Gang	org	Банда Брызгового Шлема
 Corgi Town	location	Корги Таун
-Trap	term	Ловушка
+Trap	term	ловушка
 The Labor Party	org	Трудовая Партия
 The Anti-Halo Festival Group	org	Анти-Хало Фестивальная Группа
 Shiina Tsumugi	character	Шиина Цумуги
@@ -1341,7 +1337,7 @@ Hachi	character	Хачи
 Stranger	character	Стрейнджер
 Cogi	character	Коги
 Nakayoshi	character	Накаёси
-Athletics	org	Геенна Атлетикс
+Athletics	org	Атлетика
 Mayoi	character	Майои
 Tanuki	term	Тануки
 Kawai	character	Кавай
@@ -1396,7 +1392,7 @@ Tactical Training Blu-rays	term	Тактические учебные Blu-ray
 Facilities Core Lv	term	Уровень ядра объекта
 Equipment Raffle Box	term	Коробка розыгрыша снаряжения
 PC Exclusive	term	Только для ПК
-Blu-ray Special	term	Blu-ray Специальный
+Blu-ray Special	term	Специальный Blu-ray
 Recruitment Pack	term	Пакет набора рекрутов
 Returning Sensei Only	term	Только для возвращающихся Сэнсэев
 Regular Recruitment	term	Обычный набор рекрутов
@@ -1409,7 +1405,7 @@ Advanced Tactical Training Blu-ray	term	Продвинутый тактичес�
 Superior Tactical Training Blu-ray	term	Превосходный тактический учебный Blu-ray
 The Gourmet Research Society	org	Общество гурманов
 Event	term	Событие
-Battle	term	Битва
+Battle	term	битва
 Practice	term	Практика
 Foreclosure Task Force Room	location	Комната оперативной группы по изъятию имущества
 The Make-Up Work Club	org	Клуб дополнительной работы
@@ -1489,7 +1485,7 @@ Dice Race	term	Гонка на костях
 Missing Shrimp	term	Тайна пропавших креветок
 Erase	term	Стереть
 Press	term	Нажать
-Defense	term	Защита
+Defense	term	защита
 Heading	term	Направление
 Voice	term	Голос
 Harmonica	term	Гармоника
@@ -1525,7 +1521,7 @@ The Fox of Calamity	term	Лиса Беды
 Helical No	term	Хеликал Но
 Activity Reports	term	Отчёты об активности
 Security Director General	term	Генеральный директор службы безопасности
-Drum Barrel	term	Барабанная бочка
+Drum Barrel	term	Бочка
 Splashy Helmet Gang	org	Банда Брызгающих Шлемов
 Health Channel	term	Канал здоровья
 Play Lounge	term	Игровая лаунж
@@ -1538,7 +1534,7 @@ Millennium Ruins District	location	Руинный район Миллениум�
 Deck	term	Колода
 Midori and Momoi	character	Мидори и Момои
 Hero of Abydos	term	Герой Абидоса
-Stick	term	Палка
+Stick	term	палочка
 Mashiro and Azusa	character	Маширо и Азуса
 Kunlun Mountain	location	Гора Куньлунь
 Usuba Ritsu	character	Усуба Рицу
@@ -1652,7 +1648,7 @@ Sensei. Will	term	Сэнсэй
 Meister	term	Майстер
 Sensei... Well	term	Сэнсэй
 Sensei. Wait	term	Сэнсэй
-Club Smoochie	location	Клуб Смузи
+Club Smoochie	location	Клуб Смучи
 Millennium Science School. I	org	Миллениум
 Sensei. Looking	term	Сэнсэй
 Sensei. Since	term	Сэнсэй
@@ -1819,7 +1815,7 @@ Ramini Town	location	Рамини Таун
 Arts Information Center	location	Центр Информации Искусств
 Legendary Thug	term	Легендарный Бандит
 Main Story	term	Основная История
-Extra	term	Экстра
+Extra	term	экстра
 Hoshino and Sensei	term	Хошино и Сэнсэй
 Dessert Raider	term	Дессерт Рейдер
 Bath Assistant	term	Помощник по Ванне
@@ -1874,7 +1870,7 @@ UZQueen Mode	term	Режим UZQueen
 SOF	org	SOF
 Chief Officer Nanagami Rin	character	Начальник Нанагами Рин
 Millennium Study Center	location	Миллениум Учебный Центр
-Sierra	location	Шале
+Sierra	location	Сьерра
 Expedition Team X	org	Экспедиционная Команда X
 Insufficient Pyroxenes	term	Пироксены
 Terrain	term	Террейн
@@ -1924,7 +1920,7 @@ Purr Purr	term	Пурр Пурр
 Chise and I	term	Чизе и я
 Favorability	term	Уровень симпатии
 Jellies	term	Желе
-Donuts	term	Пончики
+Donuts	term	пончики
 Yukari and I	term	Юкари и я
 Eimi. It	character	Эйми
 Ms. Akari	character	Мисс Акари
@@ -2153,7 +2149,7 @@ Officer Rin	character	Офицер Рин
 Yukari. I	character	Юкари
 Oasis Festival	term	Фестиваль Оазис
 Betrayal	term	Предательство
-Spirits	term	Духи
+Spirits	term	духи
 Habu Azami	character	Хабу Азами
 Shimiko. I	character	Шимико
 Pairing To	term	Паринг к
@@ -2320,7 +2316,6 @@ The Fox	term	Лиса
 Operation Cram	term	Операция «Зубрёжка»
 Ambush	term	Засада
 Stepping	term	Наступая на хвост тигру
-Live	term	Прямой эфир с поля боя
 Hayase Yuuka	character	Хаясэ Юука
 The Black Market	location	Чёрный рынок
 Kihehe. I	character	Ханума Макото
@@ -2348,7 +2343,7 @@ Sakura	character	Сакура
 Sensei... Thank	term	Сэнсэй
 Oh... S-Sensei	term	Сэнсэй
 Miko	term	Мико
-Water Time	term	Ватер Тайм
+Water Time	term	Водное время
 Aqua Seal	term	Аква Сил
 The Kaiser Corporation	org	Корпорация Кайзер
 Aris and I	character	Ариус
@@ -2652,7 +2647,7 @@ Great Oasis Station	location	Станция Большой Оазис
 Arona and Plana	character	Арона и Плана
 Akane and Karin	character	Аканэ и Карин
 Misaki and Hiyori	character	Мисаки и Хиори
-Bodensatz	term	Боденцатц
+Bodensatz	term	Бодензац
 At Red Winter Academy	location	Красная Зимняя Академия
 Student Dining Hall	location	Столовая для студентов
 Mudflats	location	Грязевые отмели
@@ -2665,7 +2660,7 @@ The Millennium	org	Миллениум
 Mika. What	character	Мика
 Then Ibuki	character	Ибуки
 Bunny Asuna	character	Банни Асуна
-Hot Springs Resort	location	Курорт Горячих Источников
+Hot Springs Resort	location	курорт горячих источников
 The Yin-Yang Club President	term	Президент Клуба Инь-Ян
 Isami Kaede	character	Исами Каэдэ
 Sunohara Kokona	character	Сунохара Кокона
@@ -2700,7 +2695,7 @@ Mutsuki and I	term	Муцуки и я
 Princess Chise	character	Принцесса Чисэ
 Hanae and I	term	Ханаэ и я
 Sensei. Right	term	Сэнсэй. Верно
-Dark Spirits	term	Темные духи
+Dark Spirits	term	тёмные духи
 Teapot	term	Чайник
 Natsu and I	term	Нацу и я
 Wakamo and I	term	Вакамo и я
@@ -2764,3 +2759,9 @@ TSUBAKI	character	Цубаки
 KOKONA	character	Кокона
 KISAKI	character	Кисаки
 SHUNLING	character	Шунлинг
+Sugary Magic Power	term	Сахарная магическая сила
+Purginator No.	term	Пургинатор №
+Peach Blossom	term	Цветущий персик
+Fresh Shop	term	Свежий магазин
+Coast of Light	term	Берег Света
+Divi:Sion	term	Диви:Сион

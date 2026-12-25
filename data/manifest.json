@@ -1,23 +1,23 @@
 {
   "project": "Blue Archive RU",
-  "version": "v12",
+  "version": "v13",
   "source": "Blue Archive Steam Global (English ExcelDB)",
   "source_language": "EN",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-25",
   "datasets": {
     "story": {
       "file": "story_ru.jsonl.gz",
       "rows": 225501,
       "format": "{\"rowid\",\"gid\",\"en\",\"ru\"}",
-      "sha256": "b6e803e190de608c06ef1e525a8ee6421bd4c98c0604f36ff0064bd04faee41c",
-      "size": 13254894
+      "sha256": "68888eb8c5041ddf768c53e1f59b87fb36356fccde111e3999ef96022895e4a6",
+      "size": 13255128
     },
     "ui": {
       "file": "ui_ru.jsonl.gz",
       "rows": 20876,
       "format": "{\"key\",\"en\",\"ru\"}",
-      "sha256": "9e33bc729a8a311774961f1e96023e76c3124e661a1701c1c2fa8747968f5edb",
-      "size": 1130462
+      "sha256": "8c3531439ad9ea65d58af38b9a75aef1045297c5b5fecdd1e372483ec99b72d3",
+      "size": 1130783
     },
     "extra": {
       "file": "extra_ru.jsonl.gz",
@@ -39,13 +39,13 @@
         "MinigameJankenVoiceDBSchema": 51
       },
       "format": "{\"table\",\"rowid\",\"slot\",\"target_pos\",\"en\",\"ru\"}",
-      "sha256": "fe8ba0c6871ce12a6ef557f24217125a65f6a408b4b8443e3a5e488bb22473cc",
-      "size": 3720883
+      "sha256": "22b724b8e4f751652373050b5db67a7182cbbe9e01e77c9568177e0b8e4cc369",
+      "size": 3721635
     }
   },
   "staged_db_check": {
-    "size": 427982852,
-    "sha256": "c15a84035e335d6f73f4ac701b1e9053592ee04f003d05d9589c063e68181f67",
+    "size": 427442180,
+    "sha256": "640586b4b4b127c19cf6e40c2554b7cbb90a0a6818dbcf518f1918921f804a01",
     "crc32": "0x56979e10",
     "integrity_check": "ok"
   },
@@ -54,6 +54,7 @@
     "Patcher restores original CRC32 after edits; CRC is checked by the game.",
     "CharacterDialogEmojiDBSchema is excluded (internal emoji asset keys).",
     "LocalizeSkillEffectDBSchema / LocalizeSkillNewDBSchema are excluded (test/Dummy/junk only).",
-    "SQLCipher key and game database files are not included."
+    "SQLCipher key and game database files are not included.",
+    "v13 (2026-12-25): quality audit fixes over v12 — 6,143 rows changed (story 327, UI 581, extra 5,235): item/trophy/costume names, glossary terms, gender agreement, UI plural placeholders, mixed-script homoglyphs, targeted wording."
   ]
 }

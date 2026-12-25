@@ -1,12 +1,12 @@
-[h1]Русификатор Blue Archive — полный русский перевод v12 (Steam Global)[/h1]
+[h1]Русификатор Blue Archive — полный русский перевод v13 (Steam Global)[/h1]
 
 [b]Полный русский перевод Blue Archive для Steam Global:[/b] сюжет, интерфейс, MomoTalk, навыки, описания событий, субтитры, профили и все текстовые таблицы. Открытые данные и патчер, без .exe.
 
 [list]
 [*][b]Репозиторий:[/b] https://github.com/IvoryDD-dev/blue-archive-ru-translation
-[*][b]Релиз v12:[/b] https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v12
+[*][b]Релиз v13:[/b] https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13
 [*][b]Сайт:[/b] https://ivorydd-dev.github.io/blue-archive-ru-translation/
-[*][b]Состав v12:[/b] 225 501 строка сюжета, 20 876 ключей интерфейса, 108 600 строк в 14 дополнительных таблицах (MomoTalk, лобби, события, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра).
+[*][b]Состав v13:[/b] 225 501 строка сюжета, 20 876 ключей интерфейса, 108 600 строк в 14 дополнительных таблицах (MomoTalk, лобби, события, навыки, субтитры, профили, имена, ошибки, гача-баннеры, мини-игра).
 [/list]
 
 [h2]Что переведено[/h2]
@@ -20,8 +20,8 @@
 
 [h2]Скачать[/h2]
 [list]
-[*]Открой релиз v12: https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v12
-[*]Скачай [b]blue-archive-ru-v12.zip[/b] (данные перевода, патчер, документация) и [b]SHA256SUMS.txt[/b].
+[*]Открой релиз v13: https://github.com/IvoryDD-dev/blue-archive-ru-translation/releases/tag/v13
+[*]Скачай [b]blue-archive-ru-v13.zip[/b] (данные перевода, патчер, документация) и [b]SHA256SUMS.txt[/b].
 [*]Распакуй архив в удобную папку (не в системные каталоги).
 [/list]
 
@@ -60,19 +60,20 @@ python tools/apply_translation.py `
 [h2]Частые вопросы[/h2]
 [b]Игра обновилась, перевод слетел?[/b] Steam возвращает оригинальный ExcelDB.db. После обновления нужны обновлённые данные под новую версию игры; патчер не портит несовпавшие строки, но новые строки останутся на английском до обновления датасета.
 
-[b]Почему некоторые слова остались на английском?[/b] Имена собственные, хэштеги, коды, часть латинских терминов (Blu-ray, Eleph) и внутренние ключи эмодзи (CharacterDialogEmojiDBSchema) не переводятся намеренно.
+[b]Почему некоторые слова остались на английском?[/b] Имена собственные, хэштеги, коды, обозначения типов оружия (SR, AR, SG и т.п.), аббревиатуры (EX, HP, Blu-ray, MomoTalk) и внутренние ключи эмодзи (CharacterDialogEmojiDBSchema) не переводятся намеренно; имена и термины из глоссария переведены (Eleph → Элеф).
 
 [b]Это безопасно?[/b] Скрипты открытые, исходный файл не изменяется (патчер пишет в --out), CRC32 восстанавливается до исходного, проверяется целостность SQLite. Всё равно делай бэкап.
 
 [b]Где сообщить об ошибке?[/b] Issues на GitHub: https://github.com/IvoryDD-dev/blue-archive-ru-translation/issues
 
-[h2]Changelog v12[/h2]
+[h2]Changelog v13[/h2]
 [list]
-[*]Сюжет: +1 656 свежих строк, +221 исправление, потерь кириллицы — 0.
-[*]Интерфейс: +945 пропущенных ключей, 18 UI-хотфиксов, исправлена формулировка ключа 2791927741.
-[*]Доп. таблицы: переведено 14 таблиц (108 600 строк), терминология приведена к канону (Геенна, Арк Рейнджерс, Тринити, Миллениум и др.).
+[*][b]Имена и термины:[/b] 246 названий предметов/трофеев/костюмов (Харука (платье), Шун (купальник), Кисаки, ЧВК «Кайзер», Кайтен FX Mk.0, Широ и Куро и др.) и более 1 650 строк с латинскими терминами переведены по глоссарию (ФОКС, Элеф, Сахарный Раш, Соник, Контроль толпы, Купальник, Горячий источник и др.).
+[*][b]Род и согласование:[/b] убраны заглушки «(а)/(ла)/(ась)» и исправлены ошибки рода в MomoTalk и диалогах: Сэнсэй — мужчина, ученицы — девушки; обращения к Сэнсэю и ученицам согласованы.
+[*][b]Интерфейс:[/b] 188 строк с «ученицей(ами)», «битву(и)», «карту(ы)» переписаны без скобок («Учениц Абидоса: {2}», «Побед с ученицами C&C: {0}»); 225 строк с mixed-script гомоглифами исправлены (Ариc → Арис, Вакамo → Вакамо).
+[*][b]Итого:[/b] 6 143 изменённые строки относительно v12 (сюжет 327, UI 581, доп. таблицы 5 235); сборка из чистой базы прошла с 0 пропусков, CRC32 совпадает (0x56979e10), PRAGMA integrity_check = ok.
 [*]Русификатор не запускает игру и не содержит античит-обходов.
 [/list]
 
 [h2]English[/h2]
-Russian fan localization (RU) for Blue Archive (Steam Global, English build): 225,501 story rows, 20,876 UI keys and 108,600 items across 14 extra tables, plus an open-source Python patcher for ExcelDB.db. Download the v12 release, run tools/apply_translation.py with your clean ExcelDB.db and SQLCipher key, and replace the game database while the game is closed. No game files or SQLCipher key are included. Not affiliated with NEXON, NEXON Games or Yostar.
+Russian fan localization (RU) for Blue Archive (Steam Global, English build): 225,501 story rows, 20,876 UI keys and 108,600 items across 14 extra tables, plus an open-source Python patcher for ExcelDB.db. Download the v13 release, run tools/apply_translation.py with your clean ExcelDB.db and SQLCipher key, and replace the game database while the game is closed. No game files or SQLCipher key are included. Not affiliated with NEXON, NEXON Games or Yostar.
